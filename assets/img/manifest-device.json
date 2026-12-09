@@ -1,0 +1,82 @@
+{
+ "core-lab-light": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 80
+ },
+ "core-lab-dark": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 77
+ },
+ "core-lab-sun": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 82
+ },
+ "core-library": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 87
+ },
+ "petro-catalog": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 88
+ },
+ "petro-identify": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 79
+ },
+ "petro-tables": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 68
+ },
+ "petro-michel-levy": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 65
+ },
+ "petro-atlas": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 186
+ },
+ "petro-atlas-dark": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 173
+ },
+ "petro-mineral": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 140
+ },
+ "field-session-2026": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 96
+ },
+ "field-layers-2026": {
+  "w": 2200,
+  "h": 1220,
+  "kb": 90
+ },
+ "field-en-map": {
+  "w": 2200,
+  "h": 1098,
+  "kb": 184
+ },
+ "field-en-session": {
+  "w": 2200,
+  "h": 1098,
+  "kb": 177
+ },
+ "field-en-profiles": {
+  "w": 2200,
+  "h": 1098,
+  "kb": 127
+ }
+}

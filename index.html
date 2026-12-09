@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-page-title-ru="Rocksurv — геологические приложения для поля" data-page-title-en="Rocksurv — Field geology apps">Rocksurv — Field geology apps</title>
+<meta name="description" content="Offline apps for geological mapping, geochemistry, rock classification, thin-section petrography, and drill core logging. Explore the presentations, screenshots, and technical details.">
+<meta property="og:title" content="Rocksurv — Field geology apps">
+<meta property="og:description" content="Offline apps for geological mapping, geochemistry, rock classification, thin-section petrography, and drill core logging. Explore the presentations, screenshots, and technical details.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/img/og-cover.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/field/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css?v=27">
+</head>
+<body>
+<a class="skip-link" href="#main"><span lang="ru">Перейти к содержанию</span><span lang="en">Skip to content</span></a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html" aria-label="Rocksurv — на главную">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 2.6 27.6 9.3v13.4L16 29.4 4.4 22.7V9.3L16 2.6Z" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M16 2.6v26.8M4.4 9.3 16 16.4l11.6-7.1" stroke="currentColor" stroke-width="1" opacity=".45"/>
+        <path d="M16 2.6 27.6 9.3 16 16.4 4.4 9.3 16 2.6Z" fill="#34d399" opacity=".85"/>
+      </svg>
+      <span>Rocksurv<small>GEOLOGICAL SUITE</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Основная навигация">
+      <a href="#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
+      <a href="#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
+      <a href="#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+    </nav>
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Язык / Language">
+        <button data-set-lang="ru" aria-pressed="false">RU</button>
+        <button data-set-lang="en" aria-pressed="true">EN</button>
+      </div>
+      <button class="icon-btn" data-toggle-theme aria-label="Переключить тему">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" data-menu aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню / Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav id="mobile-nav" class="nav__mobile" aria-label="Мобильная навигация / Mobile navigation">
+  <a href="#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
+  <a href="#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
+  <a href="#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+</nav>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero__glow hero__glow--1"></div>
+  <div class="hero__glow hero__glow--2"></div>
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <div class="hero__eyebrow reveal">
+          <span class="pill"><span class="dot"></span>Rocksurv · Geological Suite</span>
+          <span class="mono" style="color:var(--text-faint)"><span lang="ru">офлайн-приложения</span><span lang="en">offline applications</span></span>
+        </div>
+        <h1 class="reveal" data-delay="1">
+          <span lang="ru">Геология, которая работает <em>в поле.</em></span>
+          <span lang="en">Geology that works <em>in the field.</em></span>
+        </h1>
+        <p class="hero__lede reveal" data-delay="2">
+          <span lang="ru">Четыре приложения для полевой геологии: векторные карты и геохимия, определение пород по стандартам IUGS, оптика шлифов и каротаж бурового керна. Без интернета, на планшете и телефоне.</span>
+          <span lang="en">Four applications for field geology: vector maps and geochemistry, IUGS-standard rock classification, thin-section optics and drill-core logging. No internet, on tablet and phone.</span>
+        </p>
+        <div class="hero__cta reveal" data-delay="3">
+          <a class="btn btn--shine" href="#products">
+            <span lang="ru">Приложения линейки</span><span lang="en">Explore the suite</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#presentations">
+            <span lang="ru">Смотреть презентации</span><span lang="en">Watch presentations</span>
+          </a>
+        </div>
+        <div class="hero__stats reveal" data-delay="3">
+          <div class="hero__stat"><b data-count="4">4</b><span><span lang="ru">приложения</span><span lang="en">applications</span></span></div>
+          <div class="hero__stat"><b><span data-count="100">100</span>%</b><span><span lang="ru">работает офлайн</span><span lang="en">offline capable</span></span></div>
+          <div class="hero__stat hero__stat--plat">
+            <b>
+              <svg class="plat" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="Android"><path d="M6.4 9.5h11.2c.6 0 1 .4 1 1v7.6c0 .9-.7 1.6-1.6 1.6H7c-.9 0-1.6-.7-1.6-1.6v-7.6c0-.6.4-1 1-1Zm-2.1.2c.8 0 1.4.6 1.4 1.4v5.4a1.4 1.4 0 0 1-2.8 0v-5.4c0-.8.6-1.4 1.4-1.4Zm15.4 0c.8 0 1.4.6 1.4 1.4v5.4a1.4 1.4 0 0 1-2.8 0v-5.4c0-.8.6-1.4 1.4-1.4ZM8.1 6.9c.3-1 1-1.8 1.9-2.3l-.9-1.5a.4.4 0 0 1 .7-.4l.9 1.6a4.6 4.6 0 0 1 2.6 0l.9-1.6a.4.4 0 0 1 .7.4l-.9 1.5c.9.5 1.6 1.3 1.9 2.3H8.1Zm2.6-1.5a.6.6 0 1 0 0-1.2.6.6 0 0 0 0 1.2Zm2.6 0a.6.6 0 1 0 0-1.2.6.6 0 0 0 0 1.2Z"/></svg>
+              <svg class="plat" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="iOS"><path d="M16.6 12.7c0-1.9 1.5-2.8 1.6-2.9-.9-1.3-2.3-1.5-2.8-1.5-1.2-.1-2.3.7-2.9.7-.6 0-1.5-.7-2.5-.7-1.3 0-2.5.8-3.1 2-1.3 2.3-.3 5.7.9 7.6.6.9 1.4 1.9 2.4 1.9 1 0 1.3-.6 2.5-.6s1.5.6 2.5.6c1 0 1.7-.9 2.3-1.8.7-1 1-2 1-2.1 0 0-1.9-.7-1.9-3.2ZM14.8 6.8c.5-.6.9-1.5.8-2.4-.8 0-1.7.5-2.3 1.2-.5.5-.9 1.5-.8 2.3.9.1 1.8-.5 2.3-1.1Z"/></svg>
+            </b>
+            <span><span lang="ru">Android и iOS</span><span lang="en">Android &amp; iOS</span></span>
+          </div>
+          <div class="hero__stat"><b>EN·RU·AR</b><span><span lang="ru">интерфейсы</span><span lang="en">interfaces</span></span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal" data-delay="2">
+        <div class="hero3d" data-hero3d>
+          <div class="hero3d__tablet" data-hero3d-item="1">
+            <span class="hero__tag"><i></i>RS Field</span>
+            <img class="hero3d__fallback" src="assets/img/hero-tablet-poster-en.webp" data-src-ru="assets/img/hero-tablet-poster-ru.webp" data-src-en="assets/img/hero-tablet-poster-en.webp" width="952" height="734" loading="eager" fetchpriority="high" alt="RS Field: геологическая карта с векторными слоями на планшете">
+            <iframe class="hero3d__canvas" src="assets/mockup/tablet.html?v=5" title="RS Field на планшете" loading="eager" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+          </div>
+          <div class="hero3d__phone" data-hero3d-item="1.45">
+            <span class="hero__tag"><i></i>RS Mineralogy</span>
+            <img class="hero3d__fallback" src="assets/img/hero-phone-poster.webp" width="422" height="702" loading="lazy" alt="RS Mineralogy: микрофотография шлифа на телефоне">
+            <iframe class="hero3d__canvas" data-src="assets/mockup/phone.html?v=5" title="RS Mineralogy" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TICKER ================= -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>IUGS QAPF</span><span>Michel-Lévy nomogram</span><span>Sentinel-2 · 10 m</span><span>GOST 2.857-75</span><span>Dunham carbonate</span><span>Sibson–Wise fault rocks</span><span>PPL / XPL pairs</span><span>RHR strike &amp; dip</span><span>60 FPS strip log</span><span>Leapfrog · Micromine · Datamine</span><span>Chain of custody</span><span>EN · RU · AR</span>
+    <span>IUGS QAPF</span><span>Michel-Lévy nomogram</span><span>Sentinel-2 · 10 m</span><span>GOST 2.857-75</span><span>Dunham carbonate</span><span>Sibson–Wise fault rocks</span><span>PPL / XPL pairs</span><span>RHR strike &amp; dip</span><span>60 FPS strip log</span><span>Leapfrog · Micromine · Datamine</span><span>Chain of custody</span><span>EN · RU · AR</span>
+  </div>
+</div>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="section" id="products">
+  <div class="wrap">
+    <div class="section__head">
+      <div class="reveal">
+        <span class="kicker">01 — <span lang="ru">Линейка</span><span lang="en">The suite</span></span>
+        <h2><span lang="ru">Четыре инструмента.<br>Один полевой день.</span><span lang="en">Four tools.<br>One field day.</span></h2>
+        <p><span lang="ru">Каждое приложение закрывает свой этап работы геолога — и все они собраны вокруг одного принципа: данные рождаются в поле, а не переписываются вечером в лагере.</span><span lang="en">Each application owns one stage of the geologist’s work — and all of them share one principle: data is born in the field, not retyped in camp at night.</span></p>
+      </div>
+    </div>
+
+    <div class="products">
+
+      <!-- RS FIELD -->
+      <article class="card card--wide reveal" style="--ac:#34d399">
+        <div class="card__top">
+          <span class="card__index">01 / FIELD</span>
+        </div>
+        <h3 class="card__title"><img class="card__icon" src="assets/icons/field/icon-192.png" width="40" height="40" alt="" aria-hidden="true">RS Field</h3>
+        <p class="card__desc"><span lang="ru">Цифровой полевой дневник и карта в одном приложении. В точке наблюдения можно записать замеры и сделать снимки: координаты и фотографии сохраняются в записи. Пробы можно собрать в партии и зарегистрировать их передачу. С заранее загруженными картами и спутниковыми снимками можно работать без связи.</span><span lang="en">A digital field notebook and map in one app. Log measurements and take photos at an observation point; the record keeps the coordinates and images together. Group samples into batches and record their handover. Download maps and satellite imagery before heading out to use them offline.</span></p>
+        <div class="card__tags">
+          <span class="tag"><span lang="ru">Векторные слои</span><span lang="en">Vector layers</span></span><span class="tag"><span lang="ru">Спутниковые снимки</span><span lang="en">Satellite imagery</span></span><span class="tag"><span lang="ru">Профили рельефа</span><span lang="en">Terrain profiles</span></span><span class="tag"><span lang="ru">Отбор проб</span><span lang="en">Sampling</span></span>
+        </div>
+        <div class="card__shot">
+          <img src="assets/img/field-map.webp" data-src-ru="assets/img/field-session.webp" data-src-en="assets/img/field-map.webp" width="2000" height="1105" loading="lazy" alt="RS Field — карта с геологическими слоями">
+        </div>
+        <div class="card__foot">
+          <span class="mono">RU / EN</span>
+          <a class="link-arrow card__link" href="apps/field.html"><span lang="ru">Подробнее</span><span lang="en">Details</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- RS CLASSIFIER -->
+      <article class="card reveal" data-delay="1" style="--ac:#a3e635">
+        <div class="card__top">
+          <span class="card__index">02 / CLASSIFIER</span>
+        </div>
+        <h3 class="card__title"><img class="card__icon" src="assets/icons/classifier/icon-192.png" width="40" height="40" alt="" aria-hidden="true">RS Classifier</h3>
+        <p class="card__desc"><span lang="ru">Помогает определить породу по минеральному составу или текстуре, в зависимости от её группы. Результат можно сверить со справочником: в нём 61 тип породы с диагностическими признаками и фотографиями образцов. Отдельный инструмент пересчитывает элементы залегания и строит стереограмму по замерам.</span><span lang="en">Identify rocks from mineral composition or texture, depending on the rock group. Check the result against a reference with diagnostic features and specimen photos for 61 rock types. A separate tool converts strike and dip measurements and plots them on a stereonet.</span></p>
+        <div class="card__tags">
+          <span class="tag">61 <span lang="ru">порода</span><span lang="en">rock types</span></span><span class="tag"><span lang="ru">Определение пород</span><span lang="en">Rock identification</span></span><span class="tag"><span lang="ru">Стереограмма</span><span lang="en">Stereonet</span></span><span class="tag"><span lang="ru">Пересчёт залегания</span><span lang="en">Orientation conversions</span></span>
+        </div>
+        <div class="card__shot card__shot--phone">
+          <img src="assets/img/cls-stereonet.webp" width="900" height="1338" loading="lazy" alt="RS Classifier — стереограмма Шмидта">
+        </div>
+        <div class="card__foot">
+          <span class="mono">EN</span>
+          <a class="link-arrow card__link" href="apps/classifier.html"><span lang="ru">Подробнее</span><span lang="en">Details</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- RS PETROGRAPHY -->
+      <article class="card reveal" style="--ac:#38bdf8">
+        <div class="card__top">
+          <span class="card__index">03 / PETROGRAPHY</span>
+        </div>
+        <h3 class="card__title"><img class="card__icon" src="assets/icons/petrography/icon-192.png" width="40" height="40" alt="" aria-hidden="true">RS Petrography</h3>
+        <p class="card__desc"><span lang="ru">Определитель минералов под микроскопом. Укажите наблюдаемые признаки — например, цвет, рельеф и характер погасания. Приложение предложит подходящие минералы и покажет, какие признаки совпали. В атласе можно сравнить снимки одного поля зрения при параллельных и скрещённых николях, а в тренажёрах — отработать диагностику без микроскопа.</span><span lang="en">Identify minerals under the microscope. Enter the properties you observe, such as colour, relief and extinction. The app suggests minerals and shows which properties match. Compare images of the same field of view in plane-polarised and cross-polarised light, or practise recognition without a microscope in the simulators.</span></p>
+        <div class="card__tags">
+          <span class="tag">147 <span lang="ru">минералов</span><span lang="en">minerals</span></span><span class="tag">297 <span lang="ru">фотографий</span><span lang="en">photos</span></span><span class="tag"><span lang="ru">Парные снимки шлифов</span><span lang="en">Paired thin-section images</span></span><span class="tag"><span lang="ru">Тренажёры оптики</span><span lang="en">Optics trainers</span></span>
+        </div>
+        <div class="card__shot">
+          <img src="assets/img/petro-atlas-dark.webp" width="2200" height="1220" loading="lazy" alt="Rocksurv Petrography — атлас шлифов в тёмной теме">
+        </div>
+        <div class="card__foot">
+          <span class="mono">RU / EN</span>
+          <a class="link-arrow card__link" href="apps/petrography.html"><span lang="ru">Подробнее</span><span lang="en">Details</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- RS CORE -->
+      <article class="card card--wide reveal" data-delay="1" style="--ac:#f0b429">
+        <div class="card__top">
+          <span class="card__index">04 / CORE</span>
+        </div>
+        <h3 class="card__title"><img class="card__icon" src="assets/icons/core/icon-192.png" width="40" height="40" alt="" aria-hidden="true">RS Core</h3>
+        <p class="card__desc"><span lang="ru">Инструмент для документации бурового керна. По интервалам глубин описывают породы, контакты и структуры, из этих записей формируется литологическая колонка. Движок отрисовки уже готов; рабочая версия с экспортом таблиц для моделирования месторождений ещё разрабатывается.</span><span lang="en">A tool for logging drill core. Record rock types, contacts and structures by depth interval to build a lithology log. The rendering engine is complete; the working release with table exports for geological modelling is still in development.</span></p>
+        <div class="card__tags">
+          <span class="tag"><span lang="ru">Литологическая колонка</span><span lang="en">Lithology log</span></span><span class="tag"><span lang="ru">Интервалы по глубине</span><span lang="en">Depth intervals</span></span><span class="tag"><span lang="ru">Структуры в керне</span><span lang="en">Core structures</span></span>
+        </div>
+        <div class="card__shot">
+          <img src="assets/img/core-striplog.webp" width="1280" height="800" loading="lazy" alt="RS Core — колонка каротажа керна">
+        </div>
+        <div class="card__foot">
+          <span class="mono">RU / EN</span>
+          <a class="link-arrow card__link" href="apps/core.html"><span lang="ru">Подробнее</span><span lang="en">Details</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ECOSYSTEM ================= -->
+<section class="section section--tight" id="ecosystem">
+  <div class="wrap">
+    <div class="eco">
+      <div class="reveal">
+        <span class="kicker">02 — <span lang="ru">Принципы</span><span lang="en">Principles</span></span>
+        <h2 style="font-size:clamp(1.9rem,4vw,3rem);margin:18px 0 16px"><span lang="ru">Сделано для условий,<br>в которых работают геологи</span><span lang="en">Built for the conditions<br>geologists actually work in</span></h2>
+        <p style="color:var(--text-dim);max-width:52ch"><span lang="ru">Не «мобильная версия GIS», а инструмент, спроектированный под перчатки, солнце карьера, темноту штрека и месяцы без связи.</span><span lang="en">Not a “mobile version of GIS”, but a tool designed for gloves, open-pit sun, the darkness of a drift and months without a signal.</span></p>
+        <div class="eco__list">
+          <div class="eco__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8.5 12 3l10 5.5M5 10v7M12 10v7M19 10v7M2 20h20"/></svg>
+            <div><b><span lang="ru">100 % офлайн</span><span lang="en">100% offline</span></b>
+              <p><span lang="ru">Локальные базы (SQLite + Drift) и встроенные данные: атласы, справочники, подложки. Сеть не требуется ни для работы, ни для экспорта.</span><span lang="en">Local databases (SQLite + Drift) and embedded data: atlases, catalogues, basemaps. No network for work or export.</span></p></div>
+          </div>
+          <div class="eco__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2.4"/></svg>
+            <div><b><span lang="ru">Стандарты, а не «примерно»</span><span lang="en">Standards, not approximations</span></b>
+              <p><span lang="ru">IUGS QAPF, Dunham, Sibson–Wise, ГОСТ 2.857-75, FGDC, Michel-Lévy, RHR. Расчёты выполняет движок, а не память.</span><span lang="en">IUGS QAPF, Dunham, Sibson–Wise, GOST 2.857-75, FGDC, Michel-Lévy, RHR. The engine does the maths, not memory.</span></p></div>
+          </div>
+          <div class="eco__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+            <div><b><span lang="ru">Читаемость при любом свете</span><span lang="en">Legibility in any light</span></b>
+              <p><span lang="ru">Три темы — светлая, тёмная и «солнечная» с контрастом WCAG AAA. Крупные сенсорные цели 48–56 dp и тактильный отклик.</span><span lang="en">Three themes — light, dark and a sunlight theme at WCAG AAA contrast. 48–56 dp touch targets and haptic feedback.</span></p></div>
+          </div>
+          <div class="eco__item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-4.4 7-10V5.5L12 3 5 5.5V11c0 5.6 7 10 7 10Z"/><path d="m9 11.5 2 2 4-4"/></svg>
+            <div><b><span lang="ru">Данные, готовые к модели</span><span lang="en">Data ready for the model</span></b>
+              <p><span lang="ru">Экспорт канонических таблиц и пакетов для лаборатории. Без двойного ввода, без «перепишем вечером».</span><span lang="en">Canonical tables and laboratory packages. No double entry, no “retype it tonight”.</span></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="eco__visual reveal" data-delay="1">
+        <img src="assets/img/field-lifestyle.webp" width="848" height="1264" loading="lazy" alt="Геолог работает с приложением на обнажении">
+        <div class="eco__quote">
+          <span lang="ru">«Приложение, которое не боится ни солнца, ни перчаток, ни отсутствия сети».</span>
+          <span lang="en">“An app that fears neither sun, nor gloves, nor the absence of a network.”</span>
+          <span>RS Field · <span lang="ru">полевой пилот</span><span lang="en">field pilot</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRESENTATIONS ================= -->
+<section class="section" id="presentations">
+  <div class="wrap">
+    <div class="section__head">
+      <div class="reveal">
+        <span class="kicker">03 — <span lang="ru">Презентации</span><span lang="en">Presentations</span></span>
+        <h2><span lang="ru">Посмотреть, а не поверить на слово</span><span lang="en">See it, don’t take our word</span></h2>
+        <p><span lang="ru">Полные интерактивные презентации по каждому приложению — с реальными экранами, стандартами и техническими деталями. Открываются в браузере, работают офлайн.</span><span lang="en">Full interactive decks for each application — real screens, standards and engineering details. They open in the browser and work offline.</span></p>
+      </div>
+    </div>
+
+    <div class="decks">
+
+      <article class="deck reveal" data-deck-link>
+        <div class="deck__poster">
+          <img src="assets/img/deck-field-en.webp" data-src-ru="assets/img/deck-field-ru.webp" data-src-en="assets/img/deck-field-en.webp" width="1600" height="900" loading="lazy" alt="Презентация RS Field — обложка">
+        
+          <a class="deck__play" href="presentations/viewer.html?deck=field&amp;lang=en" data-href-ru="presentations/viewer.html?deck=field&amp;lang=ru" data-href-en="presentations/viewer.html?deck=field&amp;lang=en">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+            <span lang="ru">Смотреть презентацию</span><span lang="en">See presentation</span>
+          </a>
+        </div>
+        <div class="deck__body">
+          <div class="deck__meta"><h3>RS Field</h3><span class="mono">RU / EN</span></div>
+        </div>
+      </article>
+
+      <article class="deck reveal" data-delay="1" data-deck-link>
+        <div class="deck__poster">
+          <img src="assets/img/deck-classifier-en.webp" width="1600" height="900" loading="lazy" alt="Презентация RS Classifier — обложка">
+        
+          <a class="deck__play" href="presentations/viewer.html?deck=classifier&amp;lang=en">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+            <span lang="ru">Смотреть презентацию</span><span lang="en">See presentation</span>
+          </a>
+        </div>
+        <div class="deck__body">
+          <div class="deck__meta"><h3>RS Classifier</h3><span class="mono">EN</span></div>
+        </div>
+      </article>
+
+      <article class="deck reveal" data-deck-link>
+        <div class="deck__poster">
+          <img src="assets/img/deck-petrography-en.webp" data-src-ru="assets/img/deck-petrography-ru.webp" data-src-en="assets/img/deck-petrography-en.webp" width="1600" height="900" loading="lazy" alt="Презентация Rocksurv Petrography — обложка">
+        
+          <a class="deck__play" href="presentations/viewer.html?deck=petrography&amp;lang=en" data-href-ru="presentations/viewer.html?deck=petrography&amp;lang=ru" data-href-en="presentations/viewer.html?deck=petrography&amp;lang=en">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+            <span lang="ru">Смотреть презентацию</span><span lang="en">See presentation</span>
+          </a>
+        </div>
+        <div class="deck__body">
+          <div class="deck__meta"><h3>RS Petrography</h3><span class="mono">RU / EN</span></div>
+        </div>
+      </article>
+
+      <article class="deck reveal" data-delay="1" data-deck-link>
+        <div class="deck__poster">
+          <img src="assets/img/deck-core-en.webp" data-src-ru="assets/img/deck-core-ru.webp" data-src-en="assets/img/deck-core-en.webp" width="1600" height="900" loading="lazy" alt="Презентация Rocksurv Core — обложка">
+        
+          <a class="deck__play" href="presentations/viewer.html?deck=core&amp;lang=en" data-href-ru="presentations/viewer.html?deck=core&amp;lang=ru" data-href-en="presentations/viewer.html?deck=core&amp;lang=en">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+            <span lang="ru">Смотреть презентацию</span><span lang="en">See presentation</span>
+          </a>
+        </div>
+        <div class="deck__body">
+          <div class="deck__meta"><h3>RS Core</h3><span class="mono">RU / EN</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= STANDARDS ================= -->
+<section class="section section--tight" id="standards">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <h2><span lang="ru">Что важно для заказчика</span><span lang="en">What matters to your team</span></h2>
+    </div>
+    <div class="feature-grid reveal" style="--ac:var(--accent)">
+      <div class="feature"><h3><span lang="ru">Хранение данных</span><span lang="en">Data storage</span></h3><p><span lang="ru">Полевые записи и материалы проектов RS Field хранятся на устройстве. Загружать их в облако для работы не нужно. Резервную копию можно выгрузить отдельно.</span><span lang="en">RS Field stores field records and project files on the device. It does not require a cloud upload to work. You can export a backup separately.</span></p></div>
+      <div class="feature"><h3><span lang="ru">Работа без связи</span><span lang="en">Work offline</span></h3><p><span lang="ru">Загрузите карты участка до выезда. На маршруте можно открывать их и записывать наблюдения без интернета. Справочники пород и минералов уже встроены в приложения.</span><span lang="en">Download maps before heading out. Open them and record observations offline. The rock and mineral references are built into their apps.</span></p></div>
+      <div class="feature"><h3><span lang="ru">Контроль отбора проб</span><span lang="en">Sampling checks</span></h3><p><span lang="ru">RS Field позволяет сверить отобранные пробы с планом, учесть контрольные образцы и отметить расхождения при передаче.</span><span lang="en">RS Field lets you compare collected samples against the plan, record control samples and note discrepancies at handover.</span></p></div>
+      <div class="feature"><h3><span lang="ru">Передача результатов</span><span lang="en">Exporting results</span></h3><p><span lang="ru">Из RS Field можно выгрузить полевые данные и отдельный пакет для лаборатории. Для RS Core предусмотрен экспорт таблиц в программы моделирования месторождений.</span><span lang="en">Export field data and a separate lab package from RS Field. Table exports for geological modelling software are planned for RS Core.</span></p></div>
+      <div class="feature"><h3><span lang="ru">Учёт передачи проб</span><span lang="en">Sample traceability</span></h3><p><span lang="ru">Пробы можно объединять в партии и регистрировать их передачу. Полевой команде проще сверить, какие образцы вошли в отправку.</span><span lang="en">Group samples into batches and record their handover so the field team can check which specimens were shipped.</span></p></div>
+      <div class="feature"><h3><span lang="ru">Единые критерии описания</span><span lang="en">Consistent descriptions</span></h3><p><span lang="ru">Для определения пород RS Classifier использует принятые в отрасли критерии: минеральный состав, размер зёрен или текстуру в зависимости от группы пород. Это помогает сопоставлять описания разных специалистов.</span><span lang="en">RS Classifier applies established criteria such as mineral composition, grain size or texture, depending on the rock group. This helps teams compare descriptions made by different geologists.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2><span lang="ru">Начните с презентации нужного приложения</span><span lang="en">Start with the deck for your application</span></h2>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="#presentations"><span lang="ru">Все презентации</span><span lang="en">All decks</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 2.6 27.6 9.3v13.4L16 29.4 4.4 22.7V9.3L16 2.6Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 2.6v26.8M4.4 9.3 16 16.4l11.6-7.1" stroke="currentColor" stroke-width="1" opacity=".45"/>
+            <path d="M16 2.6 27.6 9.3 16 16.4 4.4 9.3 16 2.6Z" fill="#34d399" opacity=".85"/>
+          </svg>
+          <span>Rocksurv<small>GEOLOGICAL SUITE</small></span>
+        </a>
+        <p><span lang="ru">Офлайн-приложения для полевой геологии, петрографии и документации бурового керна.</span><span lang="en">Offline applications for field geology, petrography and drill-core documentation.</span></p>
+      </div>
+      <div>
+        <h4><span lang="ru">Приложения</span><span lang="en">Applications</span></h4>
+        <ul>
+          <li><a href="apps/field.html">RS Field</a></li>
+          <li><a href="apps/classifier.html">RS Classifier</a></li>
+          <li><a href="apps/petrography.html">RS Petrography</a></li>
+          <li><a href="apps/core.html">RS Core</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span lang="ru">Презентации</span><span lang="en">Presentations</span></h4>
+        <ul>
+          <li><a href="presentations/viewer.html?deck=field&amp;lang=ru">RS Field · RU</a></li>
+          <li><a href="presentations/viewer.html?deck=classifier&amp;lang=en">RS Classifier · EN</a></li>
+          <li><a href="presentations/viewer.html?deck=petrography&amp;lang=ru">RS Petrography · RU</a></li>
+          <li><a href="presentations/viewer.html?deck=core&amp;lang=ru">RS Core · RU</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span lang="ru">Поддержка</span><span lang="en">Support</span></h4>
+        <ul>
+          <li><a href="#standards"><span lang="ru">Для заказчика</span><span lang="en">For the customer</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Rocksurv. <span lang="ru">Все права защищены.</span><span lang="en">All rights reserved.</span></span>
+      <span class="mono"><span lang="ru">Полевая геология · Петрография · Каротаж керна</span><span lang="en">Field geology · Petrography · Core logging</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- lightbox (only on app pages, but harmless) -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+  <div class="lb__bar">
+    <span class="mono">Rocksurv</span>
+    <span class="lb__cap"></span>
+    <span class="lb__count" style="margin-left:auto"></span>
+    <button class="icon-btn lb__close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="lb__stage"><img alt=""></div>
+  <div class="lb__nav">
+    <button data-lb-prev aria-label="Предыдущий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button data-lb-next aria-label="Следующий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div>
+
+<script src="assets/js/main.js?v=27" defer></script>
+</body>
+</html>

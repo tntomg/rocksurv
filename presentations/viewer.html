@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation — Rocksurv</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+<div class="viewer">
+  <div class="viewer__bar">
+    <a class="brand" href="../index.html" aria-label="Rocksurv">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 2.6 27.6 9.3v13.4L16 29.4 4.4 22.7V9.3L16 2.6Z" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M16 2.6v26.8M4.4 9.3 16 16.4l11.6-7.1" stroke="currentColor" stroke-width="1" opacity=".45"/>
+        <path d="M16 2.6 27.6 9.3 16 16.4 4.4 9.3 16 2.6Z" fill="#34d399" opacity=".85"/>
+      </svg>
+      <span>Rocksurv</span>
+    </a>
+    <span class="viewer__title" id="vTitle">—</span>
+    <span class="viewer__title" id="vHint" style="text-transform:none;letter-spacing:.02em;font-family:var(--font-body);font-size:11.5px;color:#6d8798">
+      <span lang="ru">← → слайды · F — полный экран</span><span lang="en">← → slides · F — fullscreen</span>
+    </span>
+    <span class="spacer"></span>
+    <div class="lang" role="group" aria-label="Язык / Language" id="vLang">
+      <button data-set-lang="ru" aria-pressed="false">RU</button>
+      <button data-set-lang="en" aria-pressed="true">EN</button>
+    </div>
+    <a class="chip-link chip-link--pdf" id="vPdf" href="#" style="color:#b9cdda;border-color:rgba(148,190,214,.2)" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>PDF
+    </a>
+    <a class="icon-btn" id="vOpen" href="#" target="_blank" rel="noopener" title="Открыть отдельно / Open standalone" aria-label="Open presentation in a new tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 4h6v6M20 4l-8 8M18 14v6H4V6h6"/></svg>
+    </a>
+    <a class="icon-btn" href="../index.html" title="На главную / Home" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </a>
+  </div>
+
+  <div class="viewer__frame">
+    <iframe id="vFrame" title="Presentation" allow="fullscreen" allowfullscreen></iframe>
+    <div class="viewer__rotate" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="10" height="15" rx="2"/><path d="M17 8a5 5 0 0 1 0 8M15 6l2 2-2 2"/></svg>
+      <span lang="ru">Поверните телефон — презентация лучше в альбомном режиме</span>
+      <span lang="en">Rotate your phone — the deck is designed for landscape</span>
+    </div>
+    <div class="viewer__loading" id="vLoading"><span class="spin"></span><span lang="ru">Загрузка презентации…</span><span lang="en">Loading presentation…</span></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var DECKS = {
+    field:      { title: "RS Field",      file: "rs-field-",      langs: ["ru", "en"], pdf: "rs-field-",      app: "../apps/field.html",      slides: 17 },
+    classifier: { title: "RS Classifier", file: "rs-classifier-", langs: ["en"],       pdf: "rs-classifier-", app: "../apps/classifier.html", slides: 10 },
+    petrography:{ title: "RS Petrography",file: "rs-petrography-",langs: ["ru", "en"], pdf: "rs-petrography-",app: "../apps/petrography.html",slides: 12 },
+    core:       { title: "RS Core",       file: "rs-core-",       langs: ["ru", "en"], pdf: null,             app: "../apps/core.html",       slides: 14 }
+  };
+  var q = new URLSearchParams(location.search);
+  var key = q.get("deck") || "field";
+  var deck = DECKS[key] || DECKS.field;
+  var lang = q.get("lang");
+  if (lang !== "ru" && lang !== "en") {
+    try { lang = localStorage.getItem("rs-lang"); } catch (e) {}
+  }
+  lang = lang === "ru" ? "ru" : "en";
+  if (deck.langs.indexOf(lang) < 0) lang = deck.langs[0];
+
+  var frame = document.getElementById("vFrame");
+  var loading = document.getElementById("vLoading");
+  var pdf = document.getElementById("vPdf");
+  var open = document.getElementById("vOpen");
+  var title = document.getElementById("vTitle");
+
+  function fileFor(l) { return deck.file + l + ".html"; }
+
+  function apply(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.documentElement.dataset.lang = l;
+    var f = fileFor(l);
+    frame.src = f;
+    open.href = f;
+    title.textContent = deck.title + " · " + (l === "ru" ? "RU" : "EN") + " · " + deck.slides + " slides";
+    document.title = deck.title + " — Rocksurv";
+    if (deck.pdf) {
+      pdf.style.display = "";
+      pdf.href = "../assets/pdf/" + deck.pdf + l + ".pdf";
+    } else {
+      pdf.style.display = "none";
+    }
+    document.querySelectorAll("#vLang button").forEach(function (b) {
+      var on = b.getAttribute("data-set-lang") === l;
+      b.setAttribute("aria-pressed", String(on));
+      b.disabled = deck.langs.indexOf(b.getAttribute("data-set-lang")) < 0;
+      b.style.opacity = b.disabled ? ".32" : "1";
+    });
+    var url = new URL(location.href);
+    url.searchParams.set("deck", key);
+    url.searchParams.set("lang", l);
+    history.replaceState(null, "", url);
+  }
+
+  loading.classList.remove("is-done");
+  frame.addEventListener("load", function () { setTimeout(function () { loading.classList.add("is-done"); }, 600); });
+
+  document.querySelectorAll("#vLang button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (b.disabled) return;
+      apply(b.getAttribute("data-set-lang"));
+      try { localStorage.setItem("rs-lang", b.getAttribute("data-set-lang")); } catch (e) {}
+    });
+  });
+
+  apply(lang);
+})();
+</script>
+</body>
+</html>

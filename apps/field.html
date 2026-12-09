@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-page-title-ru="RS Field — Полевое картирование и геохимия | Rocksurv" data-page-title-en="RS Field — Field mapping and geochemistry | Rocksurv">RS Field — Field mapping and geochemistry | Rocksurv</title>
+<meta name="description" content="Offline vector maps, field observations, Sentinel-2 imagery, terrain profiles, and geochemical sampling with batch tracking and chain of custody.">
+<link rel="icon" href="../assets/icons/field/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/field/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/field/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/main.css?v=26">
+<style>:root { --ac: #9fd3a2; }</style>
+</head>
+<body>
+<a class="skip-link" href="#main"><span lang="ru">Перейти к содержанию</span><span lang="en">Skip to content</span></a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand" href="../index.html" aria-label="Rocksurv">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 2.6 27.6 9.3v13.4L16 29.4 4.4 22.7V9.3L16 2.6Z" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M16 2.6v26.8M4.4 9.3 16 16.4l11.6-7.1" stroke="currentColor" stroke-width="1" opacity=".45"/>
+        <path d="M16 2.6 27.6 9.3 16 16.4 4.4 9.3 16 2.6Z" fill="#34d399" opacity=".85"/>
+      </svg>
+      <span>Rocksurv<small>GEOLOGICAL SUITE</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Навигация">
+      <a href="../index.html#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
+      <a href="../index.html#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
+      <a href="../index.html#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+    </nav>
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Язык / Language">
+        <button data-set-lang="ru" aria-pressed="false">RU</button>
+        <button data-set-lang="en" aria-pressed="true">EN</button>
+      </div>
+      <button class="icon-btn" data-toggle-theme aria-label="Тема">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" data-menu aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню / Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav id="mobile-nav" class="nav__mobile" aria-label="Мобильная навигация / Mobile navigation">
+  <a href="../index.html#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
+  <a href="../index.html#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
+  <a href="../index.html#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+</nav>
+
+<main id="main">
+
+<section class="app-hero">
+  <div class="app-hero__glow"></div>
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html">Rocksurv</a><span>/</span><span>Rocksurv Field</span></div>
+    <img class="app-hero__icon" src="../assets/icons/field/icon-192.png" width="72" height="72" alt="" aria-hidden="true">
+    <div class="app-hero__grid">
+      <div>
+        <div class="app-hero__badges reveal">
+          <span class="pill"><span class="dot" style="background:var(--ac);box-shadow:0 0 10px var(--ac)"></span>Android</span>
+          <span class="pill"><span lang="ru">Полевой пилот · build 1.0.4</span><span lang="en">Field pilot · build 1.0.4</span></span>
+        </div>
+        <h1 class="reveal" data-delay="1">RS <span>Field</span></h1>
+        <p class="mono reveal" data-delay="2" style="color:var(--text-faint);margin-bottom:14px"><span lang="ru">Полевое картирование и геохимия</span><span lang="en">Field mapping & geochemistry</span></p>
+        <p class="app-hero__lede reveal" data-delay="2"><span lang="ru">Векторные карты, слои и полевые инструменты, наблюдения, структуры и изменения, спутниковая подложка Sentinel-2, DEM, профили рельефа и геохимический отбор с учётом партий и передачи проб — в одном офлайн-приложении.</span><span lang="en">Vector maps, layers and field tools, observations, structures and alteration, a Sentinel-2 basemap, DEM, terrain profiles and geochemical sampling with batches and custody — in one offline application.</span></p>
+        <div class="app-hero__cta reveal" data-delay="3">
+          <a class="btn" href="#presentation"><span lang="ru">Презентация</span><span lang="en">Presentation</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#gallery"><span lang="ru">Экраны</span><span lang="en">Screens</span></a>
+        </div>
+      </div>
+      <div class="reveal" data-delay="1">
+        <div class="hero-stack">
+          <div class="frame frame--tablet">
+            <img src="../assets/img/field-map.webp" data-src-ru="../assets/img/field-session.webp" data-src-en="../assets/img/field-map.webp" alt="RS Field — экран приложения">
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="specbar reveal">
+    <div><span>Платформа / Platform</span><b>Android</b></div><div><span>Интерфейс / Interface</span><b>EN · RU · AR</b></div><div><span>Офлайн / Offline</span><b><span data-count="100">0</span> %</b></div><div><span>Слайдов / Slides</span><b><span data-count="17">0</span></b></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="kicker"><span lang="ru">Возможности</span><span lang="en">Capabilities</span></span>
+      <h2><span lang="ru">Что внутри</span><span lang="en">What’s inside</span></h2>
+    </div>
+    <div class="feature-grid">
+      <article class="feature reveal" data-delay="1">
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5v-14L15 6.5 9 4Z"/><path d="M9 4v14M15 6.5v14"/></svg></div>
+        <span class="mono">MAPS & LAYERS</span>
+        <h3><span lang="ru">Карты и слои</span><span lang="en">Maps and layers</span></h3>
+        <p><span lang="ru">Векторные и растровые карты, управление слоями, масштаб и привязка. Полевая панель инструментов — всегда под рукой.</span><span lang="en">Vector and raster maps, layer control, scale and registration. The field toolbar is always at hand.</span></p>
+      </article>
+      <article class="feature reveal" data-delay="2">
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+        <span class="mono">SESSIONS</span>
+        <h3><span lang="ru">Сессии наблюдений</span><span lang="en">Observation sessions</span></h3>
+        <p><span lang="ru">Точка наблюдения, структуры и изменения/минерализация в одной сессии; координаты и снимки привязываются автоматически.</span><span lang="en">Observation point, structures and alteration/mineralisation in one session; coordinates and photos are attached automatically.</span></p>
+      </article>
+      <article class="feature reveal" data-delay="0">
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></div>
+        <span class="mono">ORIENTATION</span>
+        <h3><span lang="ru">Ориентирование</span><span lang="en">Orientation</span></h3>
+        <p><span lang="ru">Компас, GNSS-контекст, сохранённые линии и планирование маршрута прямо на экране.</span><span lang="en">Compass, GNSS context, saved lines and route planning right on screen.</span></p>
+      </article>
+      <article class="feature reveal" data-delay="1">
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
+        <span class="mono">BASEMAP</span>
+        <h3><span lang="ru">Спутник и рельеф</span><span lang="en">Satellite & elevation</span></h3>
+        <p><span lang="ru">Sentinel-2 RGB 10 м, собственные горизонтали, загрузка открытых DEM и выбранные офлайн-участки.</span><span lang="en">Sentinel-2 RGB at 10 m, own contours, open DEM downloads and selected offline areas.</span></p>
+      </article>
+      <article class="feature reveal" data-delay="2">
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/></svg></div>
+        <span class="mono">PROFILES</span>
+        <h3><span lang="ru">Профили рельефа</span><span lang="en">Terrain profiles</span></h3>
+        <p><span lang="ru">Сохранённые линии с вершинами, цветом и шириной, график высот и три расстояния по профилю.</span><span lang="en">Saved lines with vertices, colour and width, an elevation chart and three distances along the profile.</span></p>
+      </article>
+      <article class="feature reveal" data-delay="0">
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+        <span class="mono">GEOCHEM</span>
+        <h3><span lang="ru">Геохимия и партии</span><span lang="en">Geochemistry & batches</span></h3>
+        <p><span lang="ru">План и факт отбора, точечные и композитные пробы, материал, фото, контрольные образцы и передача с фиксацией расхождений.</span><span lang="en">Planned vs actual sampling, single and composite samples, material, photos, control samples and hand-over with discrepancy records.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="kicker"><span lang="ru">Детали</span><span lang="en">Details</span></span>
+      <h2><span lang="ru">Технические детали и границы</span><span lang="en">Technical details and scope</span></h2>
+    </div>
+    <dl class="details"><div class="details__row reveal"><dt>Данные / Data</dt><dd><span lang="ru">Локальная база, векторные слои (GPKG), растровые подложки; всё хранится на устройстве.</span><span lang="en">Local database, vector layers (GPKG), raster basemaps; everything stays on the device.</span></dd></div><div class="details__row reveal"><dt>Стандарты / Standards</dt><dd><span lang="ru">GNSS-привязка, <b>Sentinel-2 · 10 м</b>, открытые DEM, собственные горизонтали.</span><span lang="en">GNSS registration, <b>Sentinel-2 · 10 m</b>, open DEMs, own contour generation.</span></dd></div><div class="details__row reveal"><dt>Экспорт / Export</dt><dd><span lang="ru">Геологический пакет, пакет для лаборатории, история изменений и резервные копии.</span><span lang="en">Geological package, laboratory package, change history and backups.</span></dd></div><div class="details__row reveal"><dt>Языки / Languages</dt><dd><span lang="ru">English, русский, العربية — с поддержкой RTL.</span><span lang="en">English, Russian, Arabic — with RTL support.</span></dd></div><div class="details__row reveal"><dt>Статус / Status</dt><dd><span lang="ru">Android, полевой пилот, build 1.0.4.</span><span lang="en">Android, field pilot, build 1.0.4.</span></dd></div><div class="details__row reveal"><dt>Объём / Scope</dt><dd><span lang="ru">Лабораторные результаты, аналитический контроль и карты концентраций — вне текущей версии.</span><span lang="en">Laboratory results, analytical QC and concentration maps are outside the current scope.</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--tight" id="gallery">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <span class="kicker"><span lang="ru">Экраны</span><span lang="en">Screens</span></span>
+      <h2><span lang="ru">Как это выглядит в работе</span><span lang="en">How it looks in the field</span></h2>
+      <p><span lang="ru">Реальные экраны с планшета и телефона. Прокручивайте — экран меняется вместе с описанием; можно и стрелками, свайпом или сегментами шкалы.</span><span lang="en">Real device screens. Scroll and the screen follows the description; arrows, swipe and the progress rail work too.</span></p>
+    </div>
+    <div lang="ru"><div class="shotlist__inner" data-shotlist>
+      <ol class="shotlist__steps">
+          <li class="shotlist__step is-active" aria-current="true">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">01</span>
+              <span class="shotlist__text"><span lang="ru">Активная сессия: наблюдение, структуры, изменения</span><span lang="en">Active session: observation, structures, alteration</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">02</span>
+              <span class="shotlist__text"><span lang="ru">Геологическая карта с векторными слоями</span><span lang="en">Geological map with vector layers</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">03</span>
+              <span class="shotlist__text"><span lang="ru">Панель слоёв и полевой инструментарий</span><span lang="en">Layer panel and field toolbar</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">04</span>
+              <span class="shotlist__text"><span lang="ru">Компас, GNSS и планирование линий</span><span lang="en">Compass, GNSS and line planning</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">05</span>
+              <span class="shotlist__text"><span lang="ru">Спутниковая подложка Sentinel-2 и офлайн-участки</span><span lang="en">Sentinel-2 basemap and offline areas</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">06</span>
+              <span class="shotlist__text"><span lang="ru">Цифровая модель рельефа и собственные горизонтали</span><span lang="en">Digital elevation model and own contours</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">07</span>
+              <span class="shotlist__text"><span lang="ru">Сохранённый профиль: вершины, график высот, расстояния</span><span lang="en">Saved profile: vertices, elevation chart, distances</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">08</span>
+              <span class="shotlist__text"><span lang="ru">Геохимическая проба: план и факт, материал, фото</span><span lang="en">Geochemical sample: planned vs actual, material, photos</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">09</span>
+              <span class="shotlist__text"><span lang="ru">Партии проб и учёт передачи</span><span lang="en">Sample batches and custody records</span></span>
+            </button>
+          </li>
+      </ol>
+      <div class="shotlist__view"><div class="carousel " data-carousel tabindex="0" role="group" aria-roledescription="carousel" aria-label="RS Field screens">
+      <div class="carousel__stage">
+        <button class="carousel__nav" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="carousel__nav" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+        
+        <figure class="carousel__slide is-active">
+          <img src="../assets/img/field-session.webp" alt="Активная сессия: наблюдение, структуры, изменения" loading="eager">
+          <figcaption><b>RS Field · 01</b><span lang="ru">Активная сессия: наблюдение, структуры, изменения</span><span lang="en">Active session: observation, structures, alteration</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-map.webp" alt="Геологическая карта с векторными слоями" loading="lazy">
+          <figcaption><b>RS Field · 02</b><span lang="ru">Геологическая карта с векторными слоями</span><span lang="en">Geological map with vector layers</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-layers.webp" alt="Панель слоёв и полевой инструментарий" loading="lazy">
+          <figcaption><b>RS Field · 03</b><span lang="ru">Панель слоёв и полевой инструментарий</span><span lang="en">Layer panel and field toolbar</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-compass.webp" alt="Компас, GNSS и планирование линий" loading="lazy">
+          <figcaption><b>RS Field · 04</b><span lang="ru">Компас, GNSS и планирование линий</span><span lang="en">Compass, GNSS and line planning</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-basemap.webp" alt="Спутниковая подложка Sentinel-2 и офлайн-участки" loading="lazy">
+          <figcaption><b>RS Field · 05</b><span lang="ru">Спутниковая подложка Sentinel-2 и офлайн-участки</span><span lang="en">Sentinel-2 basemap and offline areas</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-dem.webp" alt="Цифровая модель рельефа и собственные горизонтали" loading="lazy">
+          <figcaption><b>RS Field · 06</b><span lang="ru">Цифровая модель рельефа и собственные горизонтали</span><span lang="en">Digital elevation model and own contours</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-profile.webp" alt="Сохранённый профиль: вершины, график высот, расстояния" loading="lazy">
+          <figcaption><b>RS Field · 07</b><span lang="ru">Сохранённый профиль: вершины, график высот, расстояния</span><span lang="en">Saved profile: vertices, elevation chart, distances</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-geochem.webp" alt="Геохимическая проба: план и факт, материал, фото" loading="lazy">
+          <figcaption><b>RS Field · 08</b><span lang="ru">Геохимическая проба: план и факт, материал, фото</span><span lang="en">Geochemical sample: planned vs actual, material, photos</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-batch.webp" alt="Партии проб и учёт передачи" loading="lazy">
+          <figcaption><b>RS Field · 09</b><span lang="ru">Партии проб и учёт передачи</span><span lang="en">Sample batches and custody records</span></figcaption>
+        </figure>
+      </div>
+      <p class="carousel__caption"></p>
+      <div class="carousel__foot">
+        <span class="carousel__count"></span>
+        <div class="carousel__rail" role="tablist">
+          <button class="carousel__seg is-active" role="tab" aria-label="Active session: observation, structures, alteration" aria-selected="true"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Geological map with vector layers" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Layer panel and field toolbar" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Compass, GNSS and line planning" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Sentinel-2 basemap and offline areas" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Digital elevation model and own contours" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Saved profile: vertices, elevation chart, distances" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Geochemical sample: planned vs actual, material, photos" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Sample batches and custody records" aria-selected="false"><i></i></button>
+        </div>
+      </div>
+    </div></div>
+    </div></div><div lang="en"><div class="shotlist__inner" data-shotlist>
+      <ol class="shotlist__steps">
+          <li class="shotlist__step is-active" aria-current="true">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">01</span>
+              <span class="shotlist__text"><span lang="ru">Point observation: UID, coordinates and structural measurements</span><span lang="en">Point observation: UID, coordinates and structural measurements</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">02</span>
+              <span class="shotlist__text"><span lang="ru">Geological map with vector layers and legend</span><span lang="en">Geological map with vector layers and legend</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">03</span>
+              <span class="shotlist__text"><span lang="ru">Layer panel and field toolbox</span><span lang="en">Layer panel and field toolbox</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">04</span>
+              <span class="shotlist__text"><span lang="ru">Compass, GNSS and line planning</span><span lang="en">Compass, GNSS and line planning</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">05</span>
+              <span class="shotlist__text"><span lang="ru">Sentinel-2 basemap and offline areas</span><span lang="en">Sentinel-2 basemap and offline areas</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">06</span>
+              <span class="shotlist__text"><span lang="ru">DEM and basemaps: offline download for the project</span><span lang="en">DEM and basemaps: offline download for the project</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">07</span>
+              <span class="shotlist__text"><span lang="ru">Elevation profile, distances and DEM source</span><span lang="en">Elevation profile, distances and DEM source</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">08</span>
+              <span class="shotlist__text"><span lang="ru">Field visit: sample and sampling procedure</span><span lang="en">Field visit: sample and sampling procedure</span></span>
+            </button>
+          </li>
+          <li class="shotlist__step" aria-current="false">
+            <button type="button" class="shotlist__btn">
+              <span class="shotlist__num">09</span>
+              <span class="shotlist__text"><span lang="ru">Sample batches and chain-of-custody records</span><span lang="en">Sample batches and chain-of-custody records</span></span>
+            </button>
+          </li>
+      </ol>
+      <div class="shotlist__view"><div class="carousel " data-carousel tabindex="0" role="group" aria-roledescription="carousel" aria-label="RS Field screens">
+      <div class="carousel__stage">
+        <button class="carousel__nav" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="carousel__nav" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+        
+        <figure class="carousel__slide is-active">
+          <img src="../assets/img/field-en-session.webp" alt="Point observation: UID, coordinates and structural measurements" loading="eager">
+          <figcaption><b>RS Field · 01</b><span lang="ru">Point observation: UID, coordinates and structural measurements</span><span lang="en">Point observation: UID, coordinates and structural measurements</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-map.webp" alt="Geological map with vector layers and legend" loading="lazy">
+          <figcaption><b>RS Field · 02</b><span lang="ru">Geological map with vector layers and legend</span><span lang="en">Geological map with vector layers and legend</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-layers.webp" alt="Layer panel and field toolbox" loading="lazy">
+          <figcaption><b>RS Field · 03</b><span lang="ru">Layer panel and field toolbox</span><span lang="en">Layer panel and field toolbox</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-compass.webp" alt="Compass, GNSS and line planning" loading="lazy">
+          <figcaption><b>RS Field · 04</b><span lang="ru">Compass, GNSS and line planning</span><span lang="en">Compass, GNSS and line planning</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-basemap.webp" alt="Sentinel-2 basemap and offline areas" loading="lazy">
+          <figcaption><b>RS Field · 05</b><span lang="ru">Sentinel-2 basemap and offline areas</span><span lang="en">Sentinel-2 basemap and offline areas</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-dem.webp" alt="DEM and basemaps: offline download for the project" loading="lazy">
+          <figcaption><b>RS Field · 06</b><span lang="ru">DEM and basemaps: offline download for the project</span><span lang="en">DEM and basemaps: offline download for the project</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-profile.webp" alt="Elevation profile, distances and DEM source" loading="lazy">
+          <figcaption><b>RS Field · 07</b><span lang="ru">Elevation profile, distances and DEM source</span><span lang="en">Elevation profile, distances and DEM source</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-geochem.webp" alt="Field visit: sample and sampling procedure" loading="lazy">
+          <figcaption><b>RS Field · 08</b><span lang="ru">Field visit: sample and sampling procedure</span><span lang="en">Field visit: sample and sampling procedure</span></figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="../assets/img/field-en-batch.webp" alt="Sample batches and chain-of-custody records" loading="lazy">
+          <figcaption><b>RS Field · 09</b><span lang="ru">Sample batches and chain-of-custody records</span><span lang="en">Sample batches and chain-of-custody records</span></figcaption>
+        </figure>
+      </div>
+      <p class="carousel__caption"></p>
+      <div class="carousel__foot">
+        <span class="carousel__count"></span>
+        <div class="carousel__rail" role="tablist">
+          <button class="carousel__seg is-active" role="tab" aria-label="Point observation: UID, coordinates and structural measurements" aria-selected="true"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Geological map with vector layers and legend" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Layer panel and field toolbox" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Compass, GNSS and line planning" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Sentinel-2 basemap and offline areas" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="DEM and basemaps: offline download for the project" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Elevation profile, distances and DEM source" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Field visit: sample and sampling procedure" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Sample batches and chain-of-custody records" aria-selected="false"><i></i></button>
+        </div>
+      </div>
+    </div></div>
+    </div></div>
+  </div>
+</section>
+
+
+<section class="section" id="presentation">
+  <div class="wrap">
+    <div class="pres-block reveal">
+      <div class="pres-block__poster">
+        <img src="../assets/img/deck-field-en.webp" data-src-ru="../assets/img/deck-field-ru.webp" data-src-en="../assets/img/deck-field-en.webp" alt="Презентация RS Field">
+      </div>
+      <div>
+        <span class="kicker"><span lang="ru">Презентация</span><span lang="en">Presentation</span></span>
+        <h2 style="margin-top:16px"><span lang="ru">RS Field: полный обзор</span><span lang="en">RS Field: the full story</span></h2>
+        <p><span lang="ru">Интерактивная презентация с реальными экранами, стандартами и техническими деталями. Открывается в браузере и работает без интернета.</span><span lang="en">An interactive deck with real screens, standards and engineering details. It opens in the browser and runs offline.</span></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="chip-link" href="../presentations/viewer.html?deck=field&amp;lang=ru">RU · HTML</a><a class="chip-link" href="../presentations/viewer.html?deck=field&amp;lang=en">EN · HTML</a><a class="chip-link chip-link--pdf" href="../assets/pdf/rs-field-ru.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>PDF · RU</a><a class="chip-link chip-link--pdf" href="../assets/pdf/rs-field-en.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>PDF · EN</a></div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section__head reveal" style="margin-bottom:22px">
+      <span class="kicker"><span lang="ru">Дальше по линейке</span><span lang="en">More from the suite</span></span>
+    </div>
+    <div class="next reveal"><a href="classifier.html"><span class="mono">Rocksurv Classifier</span><b>RS Classifier</b><span style="color:var(--text-dim);font-size:13px"><span lang="ru">Определение пород и структурная геометрия</span><span lang="en">Rock classification & structural geometry</span></span></a><a href="petrography.html"><span class="mono">Rocksurv Petrography</span><b>RS Petrography</b><span style="color:var(--text-dim);font-size:13px"><span lang="ru">Оптическая петрография в шлифах · планшет</span><span lang="en">Optical thin-section petrography · tablet</span></span></a><a href="core.html"><span class="mono">Rocksurv Core</span><b>RS Core</b><span style="color:var(--text-dim);font-size:13px"><span lang="ru">Каротаж керна и горных выработок</span><span lang="en">Core and mine-workings logging</span></span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../index.html">
+          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 2.6 27.6 9.3v13.4L16 29.4 4.4 22.7V9.3L16 2.6Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 2.6v26.8M4.4 9.3 16 16.4l11.6-7.1" stroke="currentColor" stroke-width="1" opacity=".45"/>
+            <path d="M16 2.6 27.6 9.3 16 16.4 4.4 9.3 16 2.6Z" fill="#34d399" opacity=".85"/>
+          </svg>
+          <span>Rocksurv<small>GEOLOGICAL SUITE</small></span>
+        </a>
+        <p><span lang="ru">Офлайн-приложения для полевой геологии, петрографии и документации бурового керна.</span><span lang="en">Offline applications for field geology, petrography and drill-core documentation.</span></p>
+      </div>
+      <div><h4><span lang="ru">Приложения</span><span lang="en">Applications</span></h4><ul>
+        <li><a href="../apps/field.html">RS Field</a></li>
+        <li><a href="../apps/classifier.html">RS Classifier</a></li>
+        <li><a href="../apps/petrography.html">RS Petrography</a></li>
+        <li><a href="../apps/core.html">RS Core</a></li></ul></div>
+      <div><h4><span lang="ru">Презентации</span><span lang="en">Presentations</span></h4><ul>
+        <li><a href="../presentations/viewer.html?deck=field&amp;lang=ru">RS Field · RU</a></li>
+        <li><a href="../presentations/viewer.html?deck=classifier&amp;lang=en">RS Classifier · EN</a></li>
+        <li><a href="../presentations/viewer.html?deck=petrography&amp;lang=ru">RS Petrography · RU</a></li>
+        <li><a href="../presentations/viewer.html?deck=core&amp;lang=ru">RS Core · RU</a></li></ul></div>
+      <div><h4><span lang="ru">Поддержка</span><span lang="en">Support</span></h4><ul>
+        <li><a href="../index.html#standards"><span lang="ru">Стандарты</span><span lang="en">Standards</span></a></li></ul></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Rocksurv. <span lang="ru">Все права защищены.</span><span lang="en">All rights reserved.</span></span>
+      <span class="mono"><span lang="ru">Полевая геология · Петрография · Каротаж керна</span><span lang="en">Field geology · Petrography · Core logging</span></span>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+  <div class="lb__bar">
+    <span class="mono">Rocksurv · RS Field</span>
+    <span class="lb__cap"></span>
+    <span class="lb__count" style="margin-left:auto"></span>
+    <button class="icon-btn lb__close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="lb__stage"><img alt=""></div>
+  <div class="lb__nav">
+    <button data-lb-prev aria-label="Предыдущий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button data-lb-next aria-label="Следующий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div>
+
+<script src="../assets/js/main.js?v=27" defer></script>
+</body>
+</html>

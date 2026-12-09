@@ -1,0 +1,177 @@
+{
+ "field-map": {
+  "w": 2000,
+  "h": 1105,
+  "kb": 398
+ },
+ "field-layers": {
+  "w": 1400,
+  "h": 773,
+  "kb": 179
+ },
+ "field-session": {
+  "w": 1400,
+  "h": 773,
+  "kb": 70
+ },
+ "field-compass": {
+  "w": 1400,
+  "h": 773,
+  "kb": 190
+ },
+ "field-classification": {
+  "w": 1400,
+  "h": 773,
+  "kb": 29
+ },
+ "field-structure": {
+  "w": 1400,
+  "h": 773,
+  "kb": 38
+ },
+ "field-basemap": {
+  "w": 1400,
+  "h": 773,
+  "kb": 44
+ },
+ "field-dem": {
+  "w": 1400,
+  "h": 773,
+  "kb": 42
+ },
+ "field-profile": {
+  "w": 1400,
+  "h": 773,
+  "kb": 59
+ },
+ "field-geochem": {
+  "w": 1400,
+  "h": 773,
+  "kb": 31
+ },
+ "field-batch": {
+  "w": 1400,
+  "h": 773,
+  "kb": 39
+ },
+ "cls-dashboard": {
+  "w": 900,
+  "h": 1316,
+  "kb": 33
+ },
+ "cls-stereonet": {
+  "w": 900,
+  "h": 1316,
+  "kb": 30
+ },
+ "cls-stereonet-planes": {
+  "w": 900,
+  "h": 1316,
+  "kb": 40
+ },
+ "cls-qapf": {
+  "w": 900,
+  "h": 1316,
+  "kb": 42
+ },
+ "cls-specimen": {
+  "w": 900,
+  "h": 1316,
+  "kb": 93
+ },
+ "cls-catalog": {
+  "w": 900,
+  "h": 1316,
+  "kb": 47
+ },
+ "cls-ternary": {
+  "w": 900,
+  "h": 1316,
+  "kb": 32
+ },
+ "petro-atlas": {
+  "w": 820,
+  "h": 1668,
+  "kb": 123
+ },
+ "petro-atlas-dark": {
+  "w": 820,
+  "h": 1668,
+  "kb": 186
+ },
+ "petro-michel-levy": {
+  "w": 820,
+  "h": 1668,
+  "kb": 53
+ },
+ "petro-mineral": {
+  "w": 820,
+  "h": 1668,
+  "kb": 112
+ },
+ "petro-paired": {
+  "w": 820,
+  "h": 1668,
+  "kb": 112
+ },
+ "petro-identify": {
+  "w": 820,
+  "h": 1668,
+  "kb": 50
+ },
+ "petro-simulator": {
+  "w": 820,
+  "h": 1668,
+  "kb": 52
+ },
+ "petro-reflected": {
+  "w": 820,
+  "h": 1668,
+  "kb": 45
+ },
+ "core-striplog": {
+  "w": 1280,
+  "h": 800,
+  "kb": 60
+ },
+ "core-interval": {
+  "w": 1280,
+  "h": 800,
+  "kb": 48
+ },
+ "core-ore": {
+  "w": 1280,
+  "h": 800,
+  "kb": 51
+ },
+ "core-patterns": {
+  "w": 1280,
+  "h": 800,
+  "kb": 45
+ },
+ "core-dark": {
+  "w": 1280,
+  "h": 800,
+  "kb": 72
+ },
+ "core-phone-log": {
+  "w": 390,
+  "h": 844,
+  "kb": 23
+ },
+ "core-pattern-library": {
+  "w": 800,
+  "h": 1280,
+  "kb": 95
+ },
+ "core-layout": {
+  "w": 390,
+  "h": 844,
+  "kb": 17
+ },
+ "field-lifestyle": {
+  "w": 848,
+  "h": 1264,
+  "kb": 96
+ }
+}
