@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-page-title-ru="RS Core — Каротаж керна и горных выработок | Rocksurv" data-page-title-en="RS Core — Drill core and mine working logging | Rocksurv">RS Core — Drill core and mine working logging | Rocksurv</title>
-<meta name="description" content="Log drill core and mine workings with vector lithology, interval topology checks, QA/QC, and export to Leapfrog, Micromine, and Datamine.">
+<title data-page-title-ru="RS Core — Каротаж керна и горных выработок | Rocksurv" data-page-title-en="RS Core — Core and mine-workings logging | Rocksurv">RS Core — Core and mine-workings logging | Rocksurv</title>
+<meta name="description" content="A field log for drill core and mine workings. Record intervals, review the strip log or unfolding, plan sampling and prepare files for data exchange.">
 <link rel="icon" href="../assets/icons/core/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/core/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/core/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/main.css?v=26">
+<link rel="stylesheet" href="../assets/css/main.css?v=25">
 <style>:root { --ac: #d7b17b; }</style>
 </head>
 <body>
@@ -28,30 +28,32 @@
       </svg>
       <span>Rocksurv<small>GEOLOGICAL SUITE</small></span>
     </a>
-    <nav class="nav__links" aria-label="Навигация">
+    <nav class="nav__links" aria-label="Main navigation" data-aria-label-ru="Основная навигация" data-aria-label-en="Main navigation">
       <a href="../index.html#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
       <a href="../index.html#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
       <a href="../index.html#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+      <a href="../support/index.html" data-support-nav><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
     </nav>
     <div class="nav__tools">
-      <div class="lang" role="group" aria-label="Язык / Language">
+      <div class="lang" role="group" aria-label="Language" data-aria-label-ru="Язык" data-aria-label-en="Language">
         <button data-set-lang="ru" aria-pressed="false">RU</button>
         <button data-set-lang="en" aria-pressed="true">EN</button>
       </div>
-      <button class="icon-btn" data-toggle-theme aria-label="Тема">
+      <button class="icon-btn" data-toggle-theme aria-label="Toggle theme" data-aria-label-ru="Переключить тему" data-aria-label-en="Toggle theme">
         <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
       </button>
-      <button class="icon-btn menu-btn" data-menu aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню / Menu">
+      <button class="icon-btn menu-btn" data-menu aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu" data-aria-label-ru="Меню" data-aria-label-en="Menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 </header>
-<nav id="mobile-nav" class="nav__mobile" aria-label="Мобильная навигация / Mobile navigation">
+<nav id="mobile-nav" class="nav__mobile" aria-label="Mobile navigation" data-aria-label-ru="Мобильная навигация" data-aria-label-en="Mobile navigation">
   <a href="../index.html#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
   <a href="../index.html#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
   <a href="../index.html#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+  <a href="../support/index.html" data-support-nav><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
 </nav>
 
 <main id="main">
@@ -69,7 +71,7 @@
         </div>
         <h1 class="reveal" data-delay="1">RS <span>Core</span></h1>
         <p class="mono reveal" data-delay="2" style="color:var(--text-faint);margin-bottom:14px"><span lang="ru">Каротаж керна и горных выработок</span><span lang="en">Core and mine-workings logging</span></p>
-        <p class="app-hero__lede reveal" data-delay="2"><span lang="ru">Корпоративная платформа документации бурового керна и горных выработок: векторная литология по ГОСТ 2.857-75 на 60 FPS, топологический контроль интервалов, QA/QC и прямой экспорт в Leapfrog, Micromine и Datamine.</span><span lang="en">An enterprise platform for drill-core and mine-workings documentation: GOST 2.857-75 vector lithology at 60 FPS, interval topology control, QA/QC and direct export to Leapfrog, Micromine and Datamine.</span></p>
+        <p class="app-hero__lede reveal" data-delay="2"><span lang="ru">Полевой журнал бурового керна и горных выработок. Ведите описание по интервалам, проверяйте замеры по литологической колонке или развёртке, планируйте опробование и готовьте файлы для обмена.</span><span lang="en">A field log for drill core and mine workings. Record intervals, review the strip log or unfolding, plan sampling and prepare files for data exchange.</span></p>
         <div class="app-hero__cta reveal" data-delay="3">
           <a class="btn" href="#presentation"><span lang="ru">Презентация</span><span lang="en">Presentation</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -79,9 +81,9 @@
       <div class="reveal" data-delay="1">
         <div class="hero-stack">
           <div class="frame frame--tablet">
-            <img src="../assets/img/core-striplog.webp" data-src-ru="../assets/img/core-striplog.webp" data-src-en="../assets/img/core-striplog.webp" alt="RS Core — экран приложения">
+            <img src="../assets/img/core-striplog.webp" data-src-ru="../assets/img/core-striplog.webp" data-src-en="../assets/img/core-striplog.webp" alt="RS Core app screen" data-alt-ru="RS Core — экран приложения" data-alt-en="RS Core app screen">
           </div>
-          <div class="hero-stack__inset"><img src="../assets/img/core-lab-sun.webp" alt="Солнечная тема: контраст для открытого карьера" loading="lazy"></div>
+          <div class="hero-stack__inset"><img src="../assets/img/core-lab-sun.webp" alt="Sunlight theme: contrast for open pits" data-alt-ru="Солнечная тема: контраст для открытого карьера" data-alt-en="Sunlight theme: contrast for open pits" loading="lazy"></div>
         </div>
       </div>
     </div>
@@ -90,7 +92,7 @@
 
 <section class="wrap">
   <div class="specbar reveal">
-    <div><span>Android · iOS · Web</span><b>Flutter</b></div><div><span>Интерфейс / Interface</span><b>EN · RU</b></div><div><span>Колонка 2000 м / 2,000 m log</span><b><span data-count="60">0</span> FPS</b></div><div><span>ACID · офлайн / offline</span><b>SQLite</b></div>
+    <div><span>Android · iOS · Web</span><b>Flutter</b></div><div><span><span lang="ru">Интерфейс</span><span lang="en">Interface</span></span><b>EN · RU</b></div><div><span><span lang="ru">Колонка 2000 м</span><span lang="en">2,000 m log</span></span><b><span data-count="60">0</span> FPS</b></div><div><span><span lang="ru">ACID · офлайн</span><span lang="en">ACID · offline</span></span><b>SQLite</b></div>
   </div>
 </section>
 
@@ -135,7 +137,7 @@
         <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/></svg></div>
         <span class="mono">EXPORT</span>
         <h3><span lang="ru">Экспорт в ГГИС</span><span lang="en">GIS export</span></h3>
-        <p><span lang="ru">Четыре канонические таблицы CSV с профилями колонок для Leapfrog Geo, Micromine, Datamine Studio RM и Vulcan.</span><span lang="en">Four canonical CSV tables with column profiles for Leapfrog Geo, Micromine, Datamine Studio RM and Vulcan.</span></p>
+        <p><span lang="ru">Экспортируйте CSV и XLSX по общим и настраиваемым профилям, в том числе для Leapfrog и Micromine. Для полной передачи используйте архив .rscexchange.</span><span lang="en">Export CSV and XLSX with generic and custom profiles, including Leapfrog and Micromine. Use a .rscexchange archive for a complete transfer.</span></p>
       </article>
     </div>
   </div>
@@ -147,7 +149,7 @@
       <span class="kicker"><span lang="ru">Детали</span><span lang="en">Details</span></span>
       <h2><span lang="ru">Технические детали и границы</span><span lang="en">Technical details and scope</span></h2>
     </div>
-    <dl class="details"><div class="details__row reveal"><dt>Стек / Stack</dt><dd><span lang="ru">Flutter 3 · Dart 3, Skia / Impeller, SQLite + Drift с ACID-транзакциями.</span><span lang="en">Flutter 3 · Dart 3, Skia / Impeller, SQLite + Drift with ACID transactions.</span></dd></div><div class="details__row reveal"><dt>Стандарты / Standards</dt><dd><span lang="ru"><b>ГОСТ 2.857-75</b>, FGDC, QA/QC в логике ГКЗ, JORC и NI 43-101.</span><span lang="en"><b>GOST 2.857-75</b>, FGDC, QA/QC aligned with GKZ, JORC and NI 43-101.</span></dd></div><div class="details__row reveal"><dt>Экспорт / Export</dt><dd><span lang="ru">collar.csv, survey.csv, intervals.csv, points.csv; профили Leapfrog, Micromine, Datamine, Vulcan.</span><span lang="en">collar.csv, survey.csv, intervals.csv, points.csv; profiles for Leapfrog, Micromine, Datamine, Vulcan.</span></dd></div><div class="details__row reveal"><dt>Производительность / Performance</dt><dd><span lang="ru">5 024 интервала, колонка 2 000 м, кадр < 2.1 мс, 60 FPS.</span><span lang="en">5,024 intervals, a 2,000 m log, < 2.1 ms frames, 60 FPS.</span></dd></div><div class="details__row reveal"><dt>Статус / Status</dt><dd><span lang="ru">Фаза 0 завершена, коммерческий MVP (фаза 1) в разработке.</span><span lang="en">Phase 0 complete, commercial MVP (phase 1) in development.</span></dd></div><div class="details__row reveal"><dt>Объём / Scope</dt><dd><span lang="ru">Модуль выработок, QA/QC-мастер и синхронизация — фаза 2.</span><span lang="en">Mine workings, the QA/QC wizard and synchronisation are planned for phase 2.</span></dd></div>
+    <dl class="details"><div class="details__row reveal"><dt><span lang="ru">Стек</span><span lang="en">Stack</span></dt><dd><span lang="ru">Flutter 3 · Dart 3, Skia / Impeller, SQLite + Drift с ACID-транзакциями.</span><span lang="en">Flutter 3 · Dart 3, Skia / Impeller, SQLite + Drift with ACID transactions.</span></dd></div><div class="details__row reveal"><dt><span lang="ru">Стандарты</span><span lang="en">Standards</span></dt><dd><span lang="ru"><b>ГОСТ 2.857-75</b>, FGDC, QA/QC в логике ГКЗ, JORC и NI 43-101.</span><span lang="en"><b>GOST 2.857-75</b>, FGDC, QA/QC aligned with GKZ, JORC and NI 43-101.</span></dd></div><div class="details__row reveal"><dt><span lang="ru">Экспорт</span><span lang="en">Export</span></dt><dd><span lang="ru">CSV / XLSX, профили для Leapfrog и Micromine, обмен полными архивами .rscexchange.</span><span lang="en">CSV / XLSX, profiles for Leapfrog and Micromine, and full .rscexchange archives.</span></dd></div><div class="details__row reveal"><dt><span lang="ru">Производительность</span><span lang="en">Performance</span></dt><dd><span lang="ru">5 024 интервала, колонка 2 000 м, кадр < 2.1 мс, 60 FPS.</span><span lang="en">5,024 intervals, a 2,000 m log, < 2.1 ms frames, 60 FPS.</span></dd></div><div class="details__row reveal"><dt><span lang="ru">Статус</span><span lang="en">Status</span></dt><dd><span lang="ru">В разработке. В презентации показаны сценарии на учебных данных.</span><span lang="en">In development. The presentation shows workflows using practice data.</span></dd></div><div class="details__row reveal"><dt><span lang="ru">Объём</span><span lang="en">Scope</span></dt><dd><span lang="ru">Скважины, горные выработки, опробование, QA/QC и обмен данными. Для работы в команде требуется настроенный сервер.</span><span lang="en">Boreholes, mine workings, sampling, QA/QC and data exchange. Team workflows require a configured server.</span></dd></div>
     </dl>
   </div>
 </section>
@@ -186,25 +188,25 @@
             </button>
           </li>
       </ol>
-      <div class="shotlist__view"><div class="carousel " data-carousel tabindex="0" role="group" aria-roledescription="carousel" aria-label="RS Core screens">
+      <div class="shotlist__view"><div class="carousel " data-carousel tabindex="0" role="group" aria-roledescription="carousel" aria-label="RS Core screens" data-aria-label-ru="Экраны RS Core" data-aria-label-en="RS Core screens">
       <div class="carousel__stage">
-        <button class="carousel__nav" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="carousel__nav" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button class="carousel__nav" data-prev aria-label="Previous" data-aria-label-ru="Предыдущий" data-aria-label-en="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="carousel__nav" data-next aria-label="Next" data-aria-label-ru="Следующий" data-aria-label-en="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
         
         <figure class="carousel__slide is-active">
-          <img src="../assets/img/core-lab-light.webp" alt="Pattern lab: синтетическая скважина 2 000 м, 5 024 интервала" loading="eager">
+          <img src="../assets/img/core-lab-light.webp" alt="Pattern lab: a 2,000 m synthetic hole with 5,024 intervals" data-alt-ru="Pattern lab: синтетическая скважина 2 000 м, 5 024 интервала" data-alt-en="Pattern lab: a 2,000 m synthetic hole with 5,024 intervals" loading="eager">
           <figcaption><b>RS Core · 01</b><span lang="ru">Pattern lab: синтетическая скважина 2 000 м, 5 024 интервала</span><span lang="en">Pattern lab: a 2,000 m synthetic hole with 5,024 intervals</span></figcaption>
         </figure>
         <figure class="carousel__slide">
-          <img src="../assets/img/core-lab-dark.webp" alt="Тёмная тема для подземных выработок" loading="lazy">
+          <img src="../assets/img/core-lab-dark.webp" alt="Dark theme for underground workings" data-alt-ru="Тёмная тема для подземных выработок" data-alt-en="Dark theme for underground workings" loading="lazy">
           <figcaption><b>RS Core · 02</b><span lang="ru">Тёмная тема для подземных выработок</span><span lang="en">Dark theme for underground workings</span></figcaption>
         </figure>
         <figure class="carousel__slide">
-          <img src="../assets/img/core-lab-sun.webp" alt="Солнечная тема: контраст для открытого карьера" loading="lazy">
+          <img src="../assets/img/core-lab-sun.webp" alt="Sunlight theme: contrast for open pits" data-alt-ru="Солнечная тема: контраст для открытого карьера" data-alt-en="Sunlight theme: contrast for open pits" loading="lazy">
           <figcaption><b>RS Core · 03</b><span lang="ru">Солнечная тема: контраст для открытого карьера</span><span lang="en">Sunlight theme: contrast for open pits</span></figcaption>
         </figure>
         <figure class="carousel__slide">
-          <img src="../assets/img/core-library.webp" alt="Библиотека знаков ГОСТ 2.857-75 / FGDC" loading="lazy">
+          <img src="../assets/img/core-library.webp" alt="GOST 2.857-75 / FGDC pattern library" data-alt-ru="Библиотека знаков ГОСТ 2.857-75 / FGDC" data-alt-en="GOST 2.857-75 / FGDC pattern library" loading="lazy">
           <figcaption><b>RS Core · 04</b><span lang="ru">Библиотека знаков ГОСТ 2.857-75 / FGDC</span><span lang="en">GOST 2.857-75 / FGDC pattern library</span></figcaption>
         </figure>
       </div>
@@ -212,10 +214,10 @@
       <div class="carousel__foot">
         <span class="carousel__count"></span>
         <div class="carousel__rail" role="tablist">
-          <button class="carousel__seg is-active" role="tab" aria-label="Pattern lab: a 2,000 m synthetic hole with 5,024 intervals" aria-selected="true"><i></i></button>
-          <button class="carousel__seg" role="tab" aria-label="Dark theme for underground workings" aria-selected="false"><i></i></button>
-          <button class="carousel__seg" role="tab" aria-label="Sunlight theme: contrast for open pits" aria-selected="false"><i></i></button>
-          <button class="carousel__seg" role="tab" aria-label="GOST 2.857-75 / FGDC pattern library" aria-selected="false"><i></i></button>
+          <button class="carousel__seg is-active" role="tab" aria-label="Pattern lab: a 2,000 m synthetic hole with 5,024 intervals" data-aria-label-ru="Pattern lab: синтетическая скважина 2 000 м, 5 024 интервала" data-aria-label-en="Pattern lab: a 2,000 m synthetic hole with 5,024 intervals" aria-selected="true"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Dark theme for underground workings" data-aria-label-ru="Тёмная тема для подземных выработок" data-aria-label-en="Dark theme for underground workings" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="Sunlight theme: contrast for open pits" data-aria-label-ru="Солнечная тема: контраст для открытого карьера" data-aria-label-en="Sunlight theme: contrast for open pits" aria-selected="false"><i></i></button>
+          <button class="carousel__seg" role="tab" aria-label="GOST 2.857-75 / FGDC pattern library" data-aria-label-ru="Библиотека знаков ГОСТ 2.857-75 / FGDC" data-aria-label-en="GOST 2.857-75 / FGDC pattern library" aria-selected="false"><i></i></button>
         </div>
       </div>
     </div></div>
@@ -229,8 +231,8 @@
       <span class="kicker"><span lang="ru">На смартфоне</span><span lang="en">On the phone</span></span>
       <h2 style="font-size:clamp(1.5rem,2.6vw,2.1rem);margin-top:14px"><span lang="ru">Тот же движок в кармане</span><span lang="en">The same engine in your pocket</span></h2>
     </div>
-    <div class="phones"><div class="phone-card reveal"><div class="phone-card__frame"><img src="../assets/img/core-phone-log.webp" alt="Тёмная тема экономит батарею в шахте; колонка листается одной рукой." loading="lazy"></div>
-          <p><span class="mono"><span lang="ru">6″ · колонка каротажа</span><span lang="en">6" · strip log</span></span><span lang="ru">Тёмная тема экономит батарею в шахте; колонка листается одной рукой.</span><span lang="en">The dark theme saves battery underground; the log scrolls one-handed.</span></p></div><div class="phone-card reveal"><div class="phone-card__frame"><img src="../assets/img/core-layout.webp" alt="Fit, Clip и Whole выбираются прямо из шторки символа вместе с масштабом глубин." loading="lazy"></div>
+    <div class="phones"><div class="phone-card reveal"><div class="phone-card__frame"><img src="../assets/img/core-phone-log.webp" alt="The dark theme saves battery underground; the log scrolls one-handed." data-alt-ru="Тёмная тема экономит батарею в шахте; колонка листается одной рукой." data-alt-en="The dark theme saves battery underground; the log scrolls one-handed." loading="lazy"></div>
+          <p><span class="mono"><span lang="ru">6″ · колонка каротажа</span><span lang="en">6" · strip log</span></span><span lang="ru">Тёмная тема экономит батарею в шахте; колонка листается одной рукой.</span><span lang="en">The dark theme saves battery underground; the log scrolls one-handed.</span></p></div><div class="phone-card reveal"><div class="phone-card__frame"><img src="../assets/img/core-layout.webp" alt="Fit, Clip and Whole are chosen in the symbol sheet together with the depth scale." data-alt-ru="Fit, Clip и Whole выбираются прямо из шторки символа вместе с масштабом глубин." data-alt-en="Fit, Clip and Whole are chosen in the symbol sheet together with the depth scale." loading="lazy"></div>
           <p><span class="mono"><span lang="ru">6″ · режимы укладки</span><span lang="en">6" · layout modes</span></span><span lang="ru">Fit, Clip и Whole выбираются прямо из шторки символа вместе с масштабом глубин.</span><span lang="en">Fit, Clip and Whole are chosen in the symbol sheet together with the depth scale.</span></p></div>
       <div class="phones__note reveal">
         <h3><span lang="ru">Планшет для каротажа, телефон — для проверки</span><span lang="en">Tablet for logging, phone for checks</span></h3>
@@ -250,7 +252,7 @@
   <div class="wrap">
     <div class="pres-block reveal">
       <div class="pres-block__poster">
-        <img src="../assets/img/deck-core-en.webp" data-src-ru="../assets/img/deck-core-ru.webp" data-src-en="../assets/img/deck-core-en.webp" alt="Презентация RS Core">
+        <img src="../assets/img/deck-core-en.webp" data-src-ru="../assets/img/deck-core-ru.webp" data-src-en="../assets/img/deck-core-en.webp" alt="RS Core presentation" data-alt-ru="Презентация RS Core" data-alt-en="RS Core presentation">
       </div>
       <div>
         <span class="kicker"><span lang="ru">Презентация</span><span lang="en">Presentation</span></span>
@@ -258,7 +260,7 @@
         <p><span lang="ru">Интерактивная презентация с реальными экранами, стандартами и техническими деталями. Открывается в браузере и работает без интернета.</span><span lang="en">An interactive deck with real screens, standards and engineering details. It opens in the browser and runs offline.</span></p>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="chip-link" href="../presentations/viewer.html?deck=core&amp;lang=ru">RU · HTML</a><a class="chip-link" href="../presentations/viewer.html?deck=core&amp;lang=en">EN · HTML</a></div>
         <p class="mono" style="color:var(--text-faint);font-size:10.5px;letter-spacing:.06em;margin-top:18px;line-height:1.7;max-width:80ch">
-          <span lang="ru">Статус разработки: векторный движок (фаза 0) завершён, коммерческий MVP (фаза 1) в работе. Модуль горных выработок, QA/QC-мастер и синхронизация — в плане фазы 2.</span><span lang="en">Development status: the vector engine (phase 0) is complete, the commercial MVP (phase 1) is in progress. Mine workings, the QA/QC wizard and sync are planned for phase 2.</span></p>
+          <span lang="ru">Обновлённая презентация показывает девять рабочих сценариев на учебных данных. Серверный обмен требует настройки.</span><span lang="en">The updated presentation shows nine workflows using practice data. Server exchange requires configuration.</span></p>
       </div>
     </div>
   </div>
@@ -270,6 +272,16 @@
       <span class="kicker"><span lang="ru">Дальше по линейке</span><span lang="en">More from the suite</span></span>
     </div>
     <div class="next reveal"><a href="field.html"><span class="mono">Rocksurv Field</span><b>RS Field</b><span style="color:var(--text-dim);font-size:13px"><span lang="ru">Полевое картирование и геохимия</span><span lang="en">Field mapping & geochemistry</span></span></a><a href="classifier.html"><span class="mono">Rocksurv Classifier</span><b>RS Classifier</b><span style="color:var(--text-dim);font-size:13px"><span lang="ru">Определение пород и структурная геометрия</span><span lang="en">Rock classification & structural geometry</span></span></a><a href="petrography.html"><span class="mono">Rocksurv Petrography</span><b>RS Petrography</b><span style="color:var(--text-dim);font-size:13px"><span lang="ru">Оптическая петрография в шлифах · планшет</span><span lang="en">Optical thin-section petrography · tablet</span></span></a></div>
+  </div>
+</section>
+
+<section class="app-help" id="support">
+  <div class="wrap">
+    <h2><span lang="ru">Поддержка и данные</span><span lang="en">Support and data</span></h2>
+    <div class="app-help__links">
+      <a href="../support/privacy-core.html"><span lang="ru">Политика конфиденциальности</span><span lang="en">Privacy policy</span></a>
+      <a href="../support/index.html"><span lang="ru">Контакты и запросы</span><span lang="en">Contact and requests</span></a>
+    </div>
   </div>
 </section>
 
@@ -295,11 +307,12 @@
         <li><a href="../apps/petrography.html">RS Petrography</a></li>
         <li><a href="../apps/core.html">RS Core</a></li></ul></div>
       <div><h4><span lang="ru">Презентации</span><span lang="en">Presentations</span></h4><ul>
-        <li><a href="../presentations/viewer.html?deck=field&amp;lang=ru">RS Field · RU</a></li>
-        <li><a href="../presentations/viewer.html?deck=classifier&amp;lang=en">RS Classifier · EN</a></li>
-        <li><a href="../presentations/viewer.html?deck=petrography&amp;lang=ru">RS Petrography · RU</a></li>
-        <li><a href="../presentations/viewer.html?deck=core&amp;lang=ru">RS Core · RU</a></li></ul></div>
+        <li><a href="../presentations/viewer.html?deck=field&amp;lang=en" data-href-ru="../presentations/viewer.html?deck=field&amp;lang=ru" data-href-en="../presentations/viewer.html?deck=field&amp;lang=en">RS Field · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
+        <li><a href="../presentations/viewer.html?deck=classifier&amp;lang=en" data-href-ru="../presentations/viewer.html?deck=classifier&amp;lang=ru" data-href-en="../presentations/viewer.html?deck=classifier&amp;lang=en">RS Classifier · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
+        <li><a href="../presentations/viewer.html?deck=petrography&amp;lang=en" data-href-ru="../presentations/viewer.html?deck=petrography&amp;lang=ru" data-href-en="../presentations/viewer.html?deck=petrography&amp;lang=en">RS Petrography · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
+        <li><a href="../presentations/viewer.html?deck=core&amp;lang=en" data-href-ru="../presentations/viewer.html?deck=core&amp;lang=ru" data-href-en="../presentations/viewer.html?deck=core&amp;lang=en">RS Core · <span lang="ru">RU</span><span lang="en">EN</span></a></li></ul></div>
       <div><h4><span lang="ru">Поддержка</span><span lang="en">Support</span></h4><ul>
+        <li><a href="../support/index.html"><span lang="ru">Поддержка и данные</span><span lang="en">Support and data</span></a></li>
         <li><a href="../index.html#standards"><span lang="ru">Стандарты</span><span lang="en">Standards</span></a></li></ul></div>
     </div>
     <div class="footer__bottom">
@@ -309,22 +322,22 @@
   </div>
 </footer>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer" data-aria-label-ru="Просмотр скриншота" data-aria-label-en="Screenshot viewer">
   <div class="lb__bar">
     <span class="mono">Rocksurv · RS Core</span>
     <span class="lb__cap"></span>
     <span class="lb__count" style="margin-left:auto"></span>
-    <button class="icon-btn lb__close" aria-label="Закрыть">
+    <button class="icon-btn lb__close" aria-label="Close" data-aria-label-ru="Закрыть" data-aria-label-en="Close">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
   </div>
   <div class="lb__stage"><img alt=""></div>
   <div class="lb__nav">
-    <button data-lb-prev aria-label="Предыдущий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button data-lb-next aria-label="Следующий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button data-lb-prev aria-label="Previous" data-aria-label-ru="Предыдущий" data-aria-label-en="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button data-lb-next aria-label="Next" data-aria-label-ru="Следующий" data-aria-label-en="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
 </div>
 
-<script src="../assets/js/main.js?v=27" defer></script>
+<script src="../assets/js/main.js?v=28" defer></script>
 </body>
 </html>

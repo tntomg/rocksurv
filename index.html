@@ -24,7 +24,7 @@
 
 <header class="nav">
   <div class="nav__inner">
-    <a class="brand" href="index.html" aria-label="Rocksurv — на главную">
+    <a class="brand" href="index.html" aria-label="Rocksurv home" data-aria-label-ru="Rocksurv — на главную" data-aria-label-en="Rocksurv home">
       <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <path d="M16 2.6 27.6 9.3v13.4L16 29.4 4.4 22.7V9.3L16 2.6Z" stroke="currentColor" stroke-width="1.5"/>
         <path d="M16 2.6v26.8M4.4 9.3 16 16.4l11.6-7.1" stroke="currentColor" stroke-width="1" opacity=".45"/>
@@ -32,30 +32,32 @@
       </svg>
       <span>Rocksurv<small>GEOLOGICAL SUITE</small></span>
     </a>
-    <nav class="nav__links" aria-label="Основная навигация">
+    <nav class="nav__links" aria-label="Main navigation" data-aria-label-ru="Основная навигация" data-aria-label-en="Main navigation">
       <a href="#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
       <a href="#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
       <a href="#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+      <a href="support/index.html" data-support-nav><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
     </nav>
     <div class="nav__tools">
-      <div class="lang" role="group" aria-label="Язык / Language">
+      <div class="lang" role="group" aria-label="Language" data-aria-label-ru="Язык" data-aria-label-en="Language">
         <button data-set-lang="ru" aria-pressed="false">RU</button>
         <button data-set-lang="en" aria-pressed="true">EN</button>
       </div>
-      <button class="icon-btn" data-toggle-theme aria-label="Переключить тему">
+      <button class="icon-btn" data-toggle-theme aria-label="Toggle theme" data-aria-label-ru="Переключить тему" data-aria-label-en="Toggle theme">
         <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
       </button>
-      <button class="icon-btn menu-btn" data-menu aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню / Menu">
+      <button class="icon-btn menu-btn" data-menu aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu" data-aria-label-ru="Меню" data-aria-label-en="Menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 </header>
-<nav id="mobile-nav" class="nav__mobile" aria-label="Мобильная навигация / Mobile navigation">
+<nav id="mobile-nav" class="nav__mobile" aria-label="Mobile navigation" data-aria-label-ru="Мобильная навигация" data-aria-label-en="Mobile navigation">
   <a href="#products"><span lang="ru">Приложения</span><span lang="en">Applications</span></a>
   <a href="#presentations"><span lang="ru">Презентации</span><span lang="en">Presentations</span></a>
   <a href="#ecosystem"><span lang="ru">Экосистема</span><span lang="en">Ecosystem</span></a>
+  <a href="support/index.html" data-support-nav><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
 </nav>
 
 <main id="main">
@@ -106,12 +108,12 @@
         <div class="hero3d" data-hero3d>
           <div class="hero3d__tablet" data-hero3d-item="1">
             <span class="hero__tag"><i></i>RS Field</span>
-            <img class="hero3d__fallback" src="assets/img/hero-tablet-poster-en.webp" data-src-ru="assets/img/hero-tablet-poster-ru.webp" data-src-en="assets/img/hero-tablet-poster-en.webp" width="952" height="734" loading="eager" fetchpriority="high" alt="RS Field: геологическая карта с векторными слоями на планшете">
-            <iframe class="hero3d__canvas" src="assets/mockup/tablet.html?v=5" title="RS Field на планшете" loading="eager" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+            <img class="hero3d__fallback" src="assets/img/hero-tablet-poster-en.webp" data-src-ru="assets/img/hero-tablet-poster-ru.webp" data-src-en="assets/img/hero-tablet-poster-en.webp" width="952" height="734" loading="eager" fetchpriority="high" alt="RS Field: geological map with vector layers on a tablet" data-alt-ru="RS Field: геологическая карта с векторными слоями на планшете" data-alt-en="RS Field: geological map with vector layers on a tablet">
+            <iframe class="hero3d__canvas" src="assets/mockup/tablet.html?v=5" title="RS Field on a tablet" data-title-ru="RS Field на планшете" data-title-en="RS Field on a tablet" loading="eager" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
           </div>
           <div class="hero3d__phone" data-hero3d-item="1.45">
             <span class="hero__tag"><i></i>RS Mineralogy</span>
-            <img class="hero3d__fallback" src="assets/img/hero-phone-poster.webp" width="422" height="702" loading="lazy" alt="RS Mineralogy: микрофотография шлифа на телефоне">
+            <img class="hero3d__fallback" src="assets/img/hero-phone-poster.webp" width="422" height="702" loading="lazy" alt="RS Mineralogy: thin-section photomicrograph on a phone" data-alt-ru="RS Mineralogy: микрофотография шлифа на телефоне" data-alt-en="RS Mineralogy: thin-section photomicrograph on a phone">
             <iframe class="hero3d__canvas" data-src="assets/mockup/phone.html?v=5" title="RS Mineralogy" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
           </div>
         </div>
@@ -152,7 +154,7 @@
           <span class="tag"><span lang="ru">Векторные слои</span><span lang="en">Vector layers</span></span><span class="tag"><span lang="ru">Спутниковые снимки</span><span lang="en">Satellite imagery</span></span><span class="tag"><span lang="ru">Профили рельефа</span><span lang="en">Terrain profiles</span></span><span class="tag"><span lang="ru">Отбор проб</span><span lang="en">Sampling</span></span>
         </div>
         <div class="card__shot">
-          <img src="assets/img/field-map.webp" data-src-ru="assets/img/field-session.webp" data-src-en="assets/img/field-map.webp" width="2000" height="1105" loading="lazy" alt="RS Field — карта с геологическими слоями">
+          <img src="assets/img/field-map.webp" data-src-ru="assets/img/field-session.webp" data-src-en="assets/img/field-map.webp" width="2000" height="1105" loading="lazy" alt="RS Field — map with geological layers" data-alt-ru="RS Field — карта с геологическими слоями" data-alt-en="RS Field — map with geological layers">
         </div>
         <div class="card__foot">
           <span class="mono">RU / EN</span>
@@ -173,7 +175,7 @@
           <span class="tag">61 <span lang="ru">порода</span><span lang="en">rock types</span></span><span class="tag"><span lang="ru">Определение пород</span><span lang="en">Rock identification</span></span><span class="tag"><span lang="ru">Стереограмма</span><span lang="en">Stereonet</span></span><span class="tag"><span lang="ru">Пересчёт залегания</span><span lang="en">Orientation conversions</span></span>
         </div>
         <div class="card__shot card__shot--phone">
-          <img src="assets/img/cls-stereonet.webp" width="900" height="1338" loading="lazy" alt="RS Classifier — стереограмма Шмидта">
+          <img src="assets/img/cls-stereonet.webp" width="900" height="1338" loading="lazy" alt="RS Classifier — Schmidt stereonet" data-alt-ru="RS Classifier — стереограмма Шмидта" data-alt-en="RS Classifier — Schmidt stereonet">
         </div>
         <div class="card__foot">
           <span class="mono">EN</span>
@@ -194,7 +196,7 @@
           <span class="tag">147 <span lang="ru">минералов</span><span lang="en">minerals</span></span><span class="tag">297 <span lang="ru">фотографий</span><span lang="en">photos</span></span><span class="tag"><span lang="ru">Парные снимки шлифов</span><span lang="en">Paired thin-section images</span></span><span class="tag"><span lang="ru">Тренажёры оптики</span><span lang="en">Optics trainers</span></span>
         </div>
         <div class="card__shot">
-          <img src="assets/img/petro-atlas-dark.webp" width="2200" height="1220" loading="lazy" alt="Rocksurv Petrography — атлас шлифов в тёмной теме">
+          <img src="assets/img/petro-atlas-dark.webp" width="2200" height="1220" loading="lazy" alt="RS Petrography — thin-section atlas in dark mode" data-alt-ru="RS Petrography — атлас шлифов в тёмной теме" data-alt-en="RS Petrography — thin-section atlas in dark mode">
         </div>
         <div class="card__foot">
           <span class="mono">RU / EN</span>
@@ -210,12 +212,12 @@
           <span class="card__index">04 / CORE</span>
         </div>
         <h3 class="card__title"><img class="card__icon" src="assets/icons/core/icon-192.png" width="40" height="40" alt="" aria-hidden="true">RS Core</h3>
-        <p class="card__desc"><span lang="ru">Инструмент для документации бурового керна. По интервалам глубин описывают породы, контакты и структуры, из этих записей формируется литологическая колонка. Движок отрисовки уже готов; рабочая версия с экспортом таблиц для моделирования месторождений ещё разрабатывается.</span><span lang="en">A tool for logging drill core. Record rock types, contacts and structures by depth interval to build a lithology log. The rendering engine is complete; the working release with table exports for geological modelling is still in development.</span></p>
+        <p class="card__desc"><span lang="ru">Полевой журнал бурового керна и горных выработок. Описывайте породы, контакты и структуры по интервалам. В презентации показаны литологическая колонка, развёртка канавы, опробование и обмен файлами. Приложение ещё разрабатывается.</span><span lang="en">A field log for drill core and mine workings. Record rock types, contacts and structures by interval. The presentation shows strip logs, trench unfoldings, sampling and file exchange. The app is still in development.</span></p>
         <div class="card__tags">
           <span class="tag"><span lang="ru">Литологическая колонка</span><span lang="en">Lithology log</span></span><span class="tag"><span lang="ru">Интервалы по глубине</span><span lang="en">Depth intervals</span></span><span class="tag"><span lang="ru">Структуры в керне</span><span lang="en">Core structures</span></span>
         </div>
         <div class="card__shot">
-          <img src="assets/img/core-striplog.webp" width="1280" height="800" loading="lazy" alt="RS Core — колонка каротажа керна">
+          <img src="assets/img/core-striplog.webp" width="1280" height="800" loading="lazy" alt="RS Core — drill core strip log" data-alt-ru="RS Core — колонка каротажа керна" data-alt-en="RS Core — drill core strip log">
         </div>
         <div class="card__foot">
           <span class="mono">RU / EN</span>
@@ -261,7 +263,7 @@
         </div>
       </div>
       <div class="eco__visual reveal" data-delay="1">
-        <img src="assets/img/field-lifestyle.webp" width="848" height="1264" loading="lazy" alt="Геолог работает с приложением на обнажении">
+        <img src="assets/img/field-lifestyle.webp" width="848" height="1264" loading="lazy" alt="Geologist using the app at an outcrop" data-alt-ru="Геолог работает с приложением на обнажении" data-alt-en="Geologist using the app at an outcrop">
         <div class="eco__quote">
           <span lang="ru">«Приложение, которое не боится ни солнца, ни перчаток, ни отсутствия сети».</span>
           <span lang="en">“An app that fears neither sun, nor gloves, nor the absence of a network.”</span>
@@ -287,7 +289,7 @@
 
       <article class="deck reveal" data-deck-link>
         <div class="deck__poster">
-          <img src="assets/img/deck-field-en.webp" data-src-ru="assets/img/deck-field-ru.webp" data-src-en="assets/img/deck-field-en.webp" width="1600" height="900" loading="lazy" alt="Презентация RS Field — обложка">
+          <img src="assets/img/deck-field-en.webp" data-src-ru="assets/img/deck-field-ru.webp" data-src-en="assets/img/deck-field-en.webp" width="1600" height="900" loading="lazy" alt="RS Field presentation cover" data-alt-ru="Обложка презентации RS Field" data-alt-en="RS Field presentation cover">
         
           <a class="deck__play" href="presentations/viewer.html?deck=field&amp;lang=en" data-href-ru="presentations/viewer.html?deck=field&amp;lang=ru" data-href-en="presentations/viewer.html?deck=field&amp;lang=en">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
@@ -301,21 +303,21 @@
 
       <article class="deck reveal" data-delay="1" data-deck-link>
         <div class="deck__poster">
-          <img src="assets/img/deck-classifier-en.webp" width="1600" height="900" loading="lazy" alt="Презентация RS Classifier — обложка">
+          <img src="assets/img/deck-classifier-en.webp" data-src-ru="assets/img/deck-classifier-ru.webp" data-src-en="assets/img/deck-classifier-en.webp" width="1600" height="900" loading="lazy" alt="RS Classifier presentation cover" data-alt-ru="Обложка презентации RS Classifier" data-alt-en="RS Classifier presentation cover">
         
-          <a class="deck__play" href="presentations/viewer.html?deck=classifier&amp;lang=en">
+          <a class="deck__play" href="presentations/viewer.html?deck=classifier&amp;lang=en" data-href-ru="presentations/viewer.html?deck=classifier&amp;lang=ru" data-href-en="presentations/viewer.html?deck=classifier&amp;lang=en">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
             <span lang="ru">Смотреть презентацию</span><span lang="en">See presentation</span>
           </a>
         </div>
         <div class="deck__body">
-          <div class="deck__meta"><h3>RS Classifier</h3><span class="mono">EN</span></div>
+          <div class="deck__meta"><h3>RS Classifier</h3><span class="mono">RU / EN</span></div>
         </div>
       </article>
 
       <article class="deck reveal" data-deck-link>
         <div class="deck__poster">
-          <img src="assets/img/deck-petrography-en.webp" data-src-ru="assets/img/deck-petrography-ru.webp" data-src-en="assets/img/deck-petrography-en.webp" width="1600" height="900" loading="lazy" alt="Презентация Rocksurv Petrography — обложка">
+          <img src="assets/img/deck-petrography-en.webp" data-src-ru="assets/img/deck-petrography-ru.webp" data-src-en="assets/img/deck-petrography-en.webp" width="1600" height="900" loading="lazy" alt="RS Petrography presentation cover" data-alt-ru="Обложка презентации RS Petrography" data-alt-en="RS Petrography presentation cover">
         
           <a class="deck__play" href="presentations/viewer.html?deck=petrography&amp;lang=en" data-href-ru="presentations/viewer.html?deck=petrography&amp;lang=ru" data-href-en="presentations/viewer.html?deck=petrography&amp;lang=en">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
@@ -329,7 +331,7 @@
 
       <article class="deck reveal" data-delay="1" data-deck-link>
         <div class="deck__poster">
-          <img src="assets/img/deck-core-en.webp" data-src-ru="assets/img/deck-core-ru.webp" data-src-en="assets/img/deck-core-en.webp" width="1600" height="900" loading="lazy" alt="Презентация Rocksurv Core — обложка">
+          <img src="assets/img/deck-core-en.webp" data-src-ru="assets/img/deck-core-ru.webp" data-src-en="assets/img/deck-core-en.webp" width="1600" height="900" loading="lazy" alt="RS Core presentation cover" data-alt-ru="Обложка презентации RS Core" data-alt-en="RS Core presentation cover">
         
           <a class="deck__play" href="presentations/viewer.html?deck=core&amp;lang=en" data-href-ru="presentations/viewer.html?deck=core&amp;lang=ru" data-href-en="presentations/viewer.html?deck=core&amp;lang=en">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
@@ -407,15 +409,16 @@
       <div>
         <h4><span lang="ru">Презентации</span><span lang="en">Presentations</span></h4>
         <ul>
-          <li><a href="presentations/viewer.html?deck=field&amp;lang=ru">RS Field · RU</a></li>
-          <li><a href="presentations/viewer.html?deck=classifier&amp;lang=en">RS Classifier · EN</a></li>
-          <li><a href="presentations/viewer.html?deck=petrography&amp;lang=ru">RS Petrography · RU</a></li>
-          <li><a href="presentations/viewer.html?deck=core&amp;lang=ru">RS Core · RU</a></li>
+          <li><a href="presentations/viewer.html?deck=field&amp;lang=en" data-href-ru="presentations/viewer.html?deck=field&amp;lang=ru" data-href-en="presentations/viewer.html?deck=field&amp;lang=en">RS Field · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
+          <li><a href="presentations/viewer.html?deck=classifier&amp;lang=en" data-href-ru="presentations/viewer.html?deck=classifier&amp;lang=ru" data-href-en="presentations/viewer.html?deck=classifier&amp;lang=en">RS Classifier · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
+          <li><a href="presentations/viewer.html?deck=petrography&amp;lang=en" data-href-ru="presentations/viewer.html?deck=petrography&amp;lang=ru" data-href-en="presentations/viewer.html?deck=petrography&amp;lang=en">RS Petrography · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
+          <li><a href="presentations/viewer.html?deck=core&amp;lang=en" data-href-ru="presentations/viewer.html?deck=core&amp;lang=ru" data-href-en="presentations/viewer.html?deck=core&amp;lang=en">RS Core · <span lang="ru">RU</span><span lang="en">EN</span></a></li>
         </ul>
       </div>
       <div>
         <h4><span lang="ru">Поддержка</span><span lang="en">Support</span></h4>
         <ul>
+          <li><a href="support/index.html"><span lang="ru">Поддержка и данные</span><span lang="en">Support and data</span></a></li>
           <li><a href="#standards"><span lang="ru">Для заказчика</span><span lang="en">For the customer</span></a></li>
         </ul>
       </div>
@@ -428,22 +431,22 @@
 </footer>
 
 <!-- lightbox (only on app pages, but harmless) -->
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer" data-aria-label-ru="Просмотр скриншота" data-aria-label-en="Screenshot viewer">
   <div class="lb__bar">
     <span class="mono">Rocksurv</span>
     <span class="lb__cap"></span>
     <span class="lb__count" style="margin-left:auto"></span>
-    <button class="icon-btn lb__close" aria-label="Закрыть">
+    <button class="icon-btn lb__close" aria-label="Close" data-aria-label-ru="Закрыть" data-aria-label-en="Close">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
   </div>
   <div class="lb__stage"><img alt=""></div>
   <div class="lb__nav">
-    <button data-lb-prev aria-label="Предыдущий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button data-lb-next aria-label="Следующий"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button data-lb-prev aria-label="Previous" data-aria-label-ru="Предыдущий" data-aria-label-en="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button data-lb-next aria-label="Next" data-aria-label-ru="Следующий" data-aria-label-en="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
 </div>
 
-<script src="assets/js/main.js?v=27" defer></script>
+<script src="assets/js/main.js?v=28" defer></script>
 </body>
 </html>

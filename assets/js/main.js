@@ -24,24 +24,33 @@
       var href = a.getAttribute("data-href-" + lang);
       if (href) a.setAttribute("href", href);
     });
-    document.querySelectorAll("[data-title-ru][data-title-en]").forEach(function (el) {
-      el.setAttribute("title", el.getAttribute("data-title-" + lang));
+    ["alt", "aria-label", "title"].forEach(function (attr) {
+      var source = "data-" + attr + "-" + lang;
+      document.querySelectorAll("[" + source + "]").forEach(function (el) {
+        el.setAttribute(attr, el.getAttribute(source));
+      });
     });
     var title = document.querySelector("title[data-page-title-" + lang + "]");
     if (title) document.title = title.getAttribute("data-page-title-" + lang);
     if (persist) store.set("rs-lang", lang);
+    updateThemeTitle();
     syncHero3dScreen(lang);
     document.dispatchEvent(new CustomEvent("rs:lang", { detail: { lang: lang } }));
   }
   setLang(store.get("rs-lang", "en"), false);
 
   /* ---------- theme ---------- */
+  function updateThemeTitle() {
+    var dark = root.getAttribute("data-theme") === "dark";
+    var russian = root.getAttribute("data-lang") === "ru";
+    document.querySelectorAll("[data-toggle-theme]").forEach(function (b) {
+      b.title = russian ? (dark ? "Солнечная тема" : "Тёмная тема") : (dark ? "Sunlight theme" : "Dark theme");
+    });
+  }
   function setTheme(theme, persist) {
     theme = theme === "sunlight" ? "sunlight" : "dark";
     root.setAttribute("data-theme", theme);
-    document.querySelectorAll("[data-toggle-theme]").forEach(function (b) {
-      b.setAttribute("title", theme === "dark" ? "Солнечная тема / Sunlight theme" : "Тёмная тема / Dark theme");
-    });
+    updateThemeTitle();
     if (persist) store.set("rs-theme", theme);
   }
   setTheme(store.get("rs-theme", window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "sunlight" : "dark"), false);

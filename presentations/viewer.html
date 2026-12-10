@@ -26,17 +26,17 @@
       <span lang="ru">← → слайды · F — полный экран</span><span lang="en">← → slides · F — fullscreen</span>
     </span>
     <span class="spacer"></span>
-    <div class="lang" role="group" aria-label="Язык / Language" id="vLang">
+    <div class="lang" role="group" aria-label="Language" id="vLang">
       <button data-set-lang="ru" aria-pressed="false">RU</button>
       <button data-set-lang="en" aria-pressed="true">EN</button>
     </div>
     <a class="chip-link chip-link--pdf" id="vPdf" href="#" style="color:#b9cdda;border-color:rgba(148,190,214,.2)" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>PDF
     </a>
-    <a class="icon-btn" id="vOpen" href="#" target="_blank" rel="noopener" title="Открыть отдельно / Open standalone" aria-label="Open presentation in a new tab">
+    <a class="icon-btn" id="vOpen" href="#" target="_blank" rel="noopener" title="Open presentation in a new tab" aria-label="Open presentation in a new tab">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 4h6v6M20 4l-8 8M18 14v6H4V6h6"/></svg>
     </a>
-    <a class="icon-btn" href="../index.html" title="На главную / Home" aria-label="Home">
+    <a class="icon-btn" id="vHome" href="../index.html" title="Home" aria-label="Home">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </a>
   </div>
@@ -55,49 +55,59 @@
 <script>
 (function () {
   var DECKS = {
-    field:      { title: "RS Field",      file: "rs-field-",      langs: ["ru", "en"], pdf: "rs-field-",      app: "../apps/field.html",      slides: 17 },
-    classifier: { title: "RS Classifier", file: "rs-classifier-", langs: ["en"],       pdf: "rs-classifier-", app: "../apps/classifier.html", slides: 10 },
-    petrography:{ title: "RS Petrography",file: "rs-petrography-",langs: ["ru", "en"], pdf: "rs-petrography-",app: "../apps/petrography.html",slides: 12 },
-    core:       { title: "RS Core",       file: "rs-core-",       langs: ["ru", "en"], pdf: null,             app: "../apps/core.html",       slides: 14 }
+    field: { title: "RS Field", file: "rs-field-", pdf: true, slides: 17 },
+    classifier: { title: "RS Classifier", file: "rs-classifier-", pdf: true, slides: 10 },
+    petrography: { title: "RS Petrography", file: "rs-petrography-", pdf: true, slides: 12 },
+    core: { title: "RS Core", file: "rs-core-", pdf: false, slides: 9 }
   };
   var q = new URLSearchParams(location.search);
-  var key = q.get("deck") || "field";
-  var deck = DECKS[key] || DECKS.field;
+  var requestedDeck = q.get("deck");
+  var key = Object.prototype.hasOwnProperty.call(DECKS, requestedDeck) ? requestedDeck : "field";
+  var deck = DECKS[key];
   var lang = q.get("lang");
   if (lang !== "ru" && lang !== "en") {
     try { lang = localStorage.getItem("rs-lang"); } catch (e) {}
   }
   lang = lang === "ru" ? "ru" : "en";
-  if (deck.langs.indexOf(lang) < 0) lang = deck.langs[0];
 
   var frame = document.getElementById("vFrame");
   var loading = document.getElementById("vLoading");
   var pdf = document.getElementById("vPdf");
   var open = document.getElementById("vOpen");
+  var home = document.getElementById("vHome");
+  var language = document.getElementById("vLang");
   var title = document.getElementById("vTitle");
 
   function fileFor(l) { return deck.file + l + ".html"; }
 
-  function apply(l) {
+  function apply(l, loadFrame) {
     lang = l;
+    var russian = l === "ru";
     document.documentElement.lang = l;
     document.documentElement.dataset.lang = l;
     var f = fileFor(l);
-    frame.src = f;
+    if (loadFrame) {
+      loading.classList.remove("is-done");
+      frame.src = f;
+    }
+    frame.title = russian ? "Презентация" : "Presentation";
+    language.setAttribute("aria-label", russian ? "Язык" : "Language");
     open.href = f;
-    title.textContent = deck.title + " · " + (l === "ru" ? "RU" : "EN") + " · " + deck.slides + " slides";
+    open.title = russian ? "Открыть презентацию в новой вкладке" : "Open presentation in a new tab";
+    open.setAttribute("aria-label", open.title);
+    home.title = russian ? "На главную" : "Home";
+    home.setAttribute("aria-label", home.title);
+    title.textContent = deck.title + " · " + l.toUpperCase() + " · " + deck.slides + (russian ? " слайдов" : " slides");
     document.title = deck.title + " — Rocksurv";
     if (deck.pdf) {
       pdf.style.display = "";
-      pdf.href = "../assets/pdf/" + deck.pdf + l + ".pdf";
+      pdf.href = "../assets/pdf/" + deck.file + l + ".pdf";
     } else {
       pdf.style.display = "none";
     }
     document.querySelectorAll("#vLang button").forEach(function (b) {
       var on = b.getAttribute("data-set-lang") === l;
       b.setAttribute("aria-pressed", String(on));
-      b.disabled = deck.langs.indexOf(b.getAttribute("data-set-lang")) < 0;
-      b.style.opacity = b.disabled ? ".32" : "1";
     });
     var url = new URL(location.href);
     url.searchParams.set("deck", key);
@@ -105,18 +115,32 @@
     history.replaceState(null, "", url);
   }
 
-  loading.classList.remove("is-done");
-  frame.addEventListener("load", function () { setTimeout(function () { loading.classList.add("is-done"); }, 600); });
+  function remember(l) {
+    try { localStorage.setItem("rs-lang", l); } catch (e) {}
+  }
+
+  frame.addEventListener("load", function () {
+    loading.classList.add("is-done");
+    try {
+      var file = frame.contentWindow.location.pathname.split("/").pop();
+      var otherLang = lang === "en" ? "ru" : "en";
+      if (file === fileFor(otherLang)) {
+        apply(otherLang, false);
+        remember(otherLang);
+      }
+    } catch (e) {}
+  });
 
   document.querySelectorAll("#vLang button").forEach(function (b) {
     b.addEventListener("click", function () {
-      if (b.disabled) return;
-      apply(b.getAttribute("data-set-lang"));
-      try { localStorage.setItem("rs-lang", b.getAttribute("data-set-lang")); } catch (e) {}
+      var selected = b.getAttribute("data-set-lang");
+      if (selected === lang) return;
+      apply(selected, true);
+      remember(selected);
     });
   });
 
-  apply(lang);
+  apply(lang, true);
 })();
 </script>
 </body>
